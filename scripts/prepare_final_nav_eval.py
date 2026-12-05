@@ -9,7 +9,7 @@ import h5py
 import numpy as np
 
 
-def prepare(output: Path):
+def prepare(output: Path, split='trajectory'):
     project = Path(__file__).resolve().parents[1]
     # Match the assets used to generate these demonstrations and by the
     # completed smoke evaluation, including pending jobs' submitted wrappers.
@@ -17,8 +17,14 @@ def prepare(output: Path):
     spec = importlib.util.spec_from_file_location("benchmark_converter", project / "molmospaces/scripts/benchmarks/create_json_benchmark.py")
     converter = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(converter)
-    root = project / "results/final/trajectory/val"
-    train = {p.resolve() for p in (project / "results/final/trajectory/train").glob("house_*/*.h5")}
+    if split not in ('trajectory', 'house'):
+        raise ValueError(split)
+    split_root = project / 'results/final' / split
+    root = split_root / 'val'
+    train = {p.resolve() for p in (split_root / 'train').glob('house_*/*.h5')}
+    if split == 'house':
+        manifest = json.loads((split_root / 'split_manifest.json').read_text())
+        assert not set(manifest['houses']['train']) & set(manifest['houses']['val'])
     episodes = []
     for path in sorted(root.glob("house_*/*.h5")):
         assert path.resolve() not in train, f"Train/validation overlap: {path}"
@@ -43,10 +49,11 @@ def prepare(output: Path):
                 episode["task"].update(task_cls="lrl_molmospaces_extensions.tasks.nav_to_door_opening_task.NavToDoorOpeningTask", task_type="nav_to_door_opening")
                 episode["seed"] = 42
                 episodes.append(episode)
-    assert len(episodes) == 90, f"Expected all 90 validation trajectories, got {len(episodes)}"
+    expected = 90 if split == 'trajectory' else 169
+    assert len(episodes) == expected, f"Expected {expected} validation trajectories, got {len(episodes)}"
     output.mkdir(parents=True, exist_ok=True)
     (output / "benchmark.json").write_text(json.dumps(episodes, indent=2) + "\n")
-    (output / "benchmark_metadata.json").write_text(json.dumps({"episodes": 90, "split": "trajectory validation", "scene_split": "train", "description": "Recorded starts, model-controlled full navigation-to-door task; no expert action replay."}, indent=2) + "\n")
+    (output / "benchmark_metadata.json").write_text(json.dumps({"episodes": expected, "split": split + " validation", "scene_split": "train", "description": "Recorded starts, model-controlled full navigation-to-door task; no expert action replay."}, indent=2) + "\n")
     print(f"Prepared all {len(episodes)} held-out trajectory starts at {output}", flush=True)
 
 

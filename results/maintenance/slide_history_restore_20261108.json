@@ -1,0 +1,787 @@
+{
+  "restored_utc": "2026-11-08T06:41:20.044006+00:00",
+  "reason": "User requested restoring slide history and preserving it in future cleanups.",
+  "source": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/slide_history",
+  "destination": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/slide_history",
+  "verified_regular_files": 155,
+  "verified_bytes": 482885781,
+  "verification": "Every restored file matched archived SHA-256 and tree paths before index updates.",
+  "files": [
+    {
+      "path": "2026-09-02_long_horizon_vla_progress.md",
+      "sha256": "484793fcd054711948a7f4acc1531525fc274b57f9d274633fe806f8e3d629f6",
+      "bytes": 5214
+    },
+    {
+      "path": "2026-09-07_per_door_vla_dataset_progress.md",
+      "sha256": "ec8cecfac8319a26602e69eb1d550cb6459b83ac66dbba95a03a721af4093037",
+      "bytes": 1527
+    },
+    {
+      "path": "2026-09-14_single_panel_door_stability_plan.md",
+      "sha256": "965faebcc51ebc80040dec488963dd2769f4fc0dab044f183b1a97f3400e1139",
+      "bytes": 1724
+    },
+    {
+      "path": "2026-09-22_abcdef_train_closed_loop_index.json",
+      "sha256": "fe63bae86591272bbdafeed88247fa11827571b683375217c71f751d983df80e",
+      "bytes": 788
+    },
+    {
+      "path": "2026-10-05_nav_door_dataset_and_training_progress.md",
+      "sha256": "b2a417f5b1a3dc97bae00509c25178a68e5cbc2cb489615437095720d5bcaa29",
+      "bytes": 7029
+    },
+    {
+      "path": "2026-10-12_long_horizon_results_and_next_experiments.md",
+      "sha256": "2a6235db4d17b6f2cdc6b9a41024b242173dd4c1b4334d24a2e672bad692331a",
+      "bytes": 6650
+    },
+    {
+      "path": "2026-10-12_original_multitask_door_grasp_audit.json",
+      "sha256": "6e1812a686114baee405164607c65bb144681ad082b840c5b5570ae284d4db1d",
+      "bytes": 57063
+    },
+    {
+      "path": "2026-10-19_original_model_opening_and_grasp_results.md",
+      "sha256": "72aae50e643491272ceb4faa29006904dacea4cad585bb6a9c71c7a068351a3f",
+      "bytes": 3783
+    },
+    {
+      "path": "2026-11-01_training_and_next_steps_status.json",
+      "sha256": "3addb944232a3ca977e7bc653884e3eaec9fe57c1bb390254e465140e610491d",
+      "bytes": 483
+    },
+    {
+      "path": "2026-11-02_training_and_next_steps_status.json",
+      "sha256": "1adea6ed47f38d65bc2af7f8fe4f698e07a3b7fad9357e433aa527d4a6afe0a5",
+      "bytes": 515
+    },
+    {
+      "path": "2026-11-02_training_progress_and_next_steps.md",
+      "sha256": "8ea9c9ba77830443d4faab607f9cb41fce642bcfa71835284fe0da8a41801800",
+      "bytes": 4353
+    },
+    {
+      "path": "README.md",
+      "sha256": "af02795a9d84b49727027a02c6afe8956d7fb8fb440d571b5aafc306eacdaec7",
+      "bytes": 2156
+    },
+    {
+      "path": "media/2026-10-02/README.md",
+      "sha256": "a99c1e0bda1eacd041840649c9e4af2e25db38624a6cf2127ba711ca7b1745ad",
+      "bytes": 878
+    },
+    {
+      "path": "media/2026-10-02/episode_033_house_38_expert_recovery_success_with_grasp.gif",
+      "sha256": "e11955de3d095a381b38dad84439814721abb5e0ed5b0c9789c33380e9b00a9c",
+      "bytes": 6284573
+    },
+    {
+      "path": "media/2026-10-02/manifest.json",
+      "sha256": "0763e79fc54f2927e426f2f53dace6e147f772df100110b7baa7a97e0dfc1f62",
+      "bytes": 826
+    },
+    {
+      "path": "media/2026-10-19/2026-10-19_slide_media.zip",
+      "sha256": "a0ccca543e96242e2d3419cadf68728ff49f114cea557b89417da27c4515a21a",
+      "bytes": 231303
+    },
+    {
+      "path": "media/2026-10-19/README.md",
+      "sha256": "efb6aa21608713f3d86a24359ac8839faa7610ac2ae04ff040bbb9edb514c047",
+      "bytes": 2634
+    },
+    {
+      "path": "media/2026-10-19/evaluation_table_data.json",
+      "sha256": "0d72c3741c0f88419f166733d79c2850c0a5da3585dd44e6605d8b599b2e3f28",
+      "bytes": 1299
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/README.md",
+      "sha256": "78fab8c6bb41d660cec7f277610215015c7d39211d3d81ce57422d1bf3e77a8c",
+      "bytes": 4677
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/expert_grasp_audit.png",
+      "sha256": "3abcf1e5f95b8ba5d674b3e5754aa04b6c3809ba5c8d965a6b2ecc13fdfc7afd",
+      "bytes": 169426
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/grasp_audit.json",
+      "sha256": "89c4038c20570bd4147628f8c5bd33ec48a9aeefd35d812d4c8665e9c4822047",
+      "bytes": 1374499
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/index.html",
+      "sha256": "07199e8976524b9d993c919626bd59275d6fd570914ec13b3f8b4edea3e964c9",
+      "bytes": 2864
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/pull_expert_grasp_comparison.mp4",
+      "sha256": "4bf0e3695b22d81e6c03c2f6d988d31e50d087105a084ff20cdaf50d3bf650a0",
+      "bytes": 5343656
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/pull_expert_grasp_preview.jpg",
+      "sha256": "8826c0e8f736213f4c0fc04d9bbb7e4780efe2677a2aad8a2f2a810e17137ecb",
+      "bytes": 144929
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/push_expert_grasp_comparison.mp4",
+      "sha256": "c0e8466649f4e0e71fbc757ee6af277b7408c0febd192471236e505ef18337c0",
+      "bytes": 7604989
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/push_expert_grasp_preview.jpg",
+      "sha256": "80c7e4b90477b11c77bad54d44c637bc871566b5635e0b93e7b76bdecc45bb21",
+      "bytes": 139735
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/trajectory_metrics.csv",
+      "sha256": "fe7511efe7812468fe046828cd6f3a4bc1fe8e7121b0597312f42a9bcf71d5c6",
+      "bytes": 237318
+    },
+    {
+      "path": "media/2026-10-19/expert_grasp_comparison/visual_examples.json",
+      "sha256": "f4beb9cd26258ea4cad64a4d4392cf422bc7b3dbe90448d03fefa825e982b91b",
+      "bytes": 2887
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/README.md",
+      "sha256": "5cc596a825c6b66b5ce375a0abac54195e0b9a613bbed2889610cec27adbd785",
+      "bytes": 3096
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_006_house_446_push_opened_below_grasp_threshold.gif",
+      "sha256": "a1f37e2fcfa615bf693afa81ae2465a7ecabce545c37968e32c9fbc5f7893718",
+      "bytes": 20354502
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_006_house_446_push_opened_below_grasp_threshold.mp4",
+      "sha256": "c006d2c28da1b6dfcbb73fc33f58e564c8ff3ee1dfd615e60093ae04c268d4ca",
+      "bytes": 2583939
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_011_house_850_push_opened_below_grasp_threshold.gif",
+      "sha256": "66d31d0235b6c66e0df2214dc736b3d6f28eab9533a195f2db99033b3d6e513f",
+      "bytes": 21075337
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_011_house_850_push_opened_below_grasp_threshold.mp4",
+      "sha256": "266a9da15cc888e0d4cf4a21dea04b08d92ce2c071266e83d5207107fd34d104",
+      "bytes": 2435257
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_041_house_856_push_opened_below_grasp_threshold.gif",
+      "sha256": "480ab93ea017c9cc193bcd48efaf65d53e6007ad6ac38b6d6c2ded991e424322",
+      "bytes": 69505308
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_041_house_856_push_opened_below_grasp_threshold.mp4",
+      "sha256": "3a271fb7ac7c94b93d832a5fe6aa7570a2e9fa3c5b5bc9e355c8175bf7048141",
+      "bytes": 7425783
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_057_house_583_pull_opened_below_grasp_threshold.gif",
+      "sha256": "b406659ea7d1bb4a9b6c064ef4546968df97a4599667351bc2afd615ac2ddfec",
+      "bytes": 21861979
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/episode_057_house_583_pull_opened_below_grasp_threshold.mp4",
+      "sha256": "aa9178ca9f9edd4333238ad5b7c07305ac43c28ae0684ea078e05588de99075b",
+      "bytes": 2661707
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/index.html",
+      "sha256": "5c506188e8b3576c5f263cb2b66e519f6ecf8f902ea2c5a148006a1ecd8ae805",
+      "bytes": 4734
+    },
+    {
+      "path": "media/2026-10-19/grasp_review/manifest.json",
+      "sha256": "c7af4f6358f99088c0d0bd326876ae99f9b6d86fbe0e44c0b7f379dadf4abb29",
+      "bytes": 11547
+    },
+    {
+      "path": "media/2026-10-19/index.html",
+      "sha256": "2b226ccdffc67fdb2a9478985e20304375570592e8f6072ce9cccac7f547d410",
+      "bytes": 2050
+    },
+    {
+      "path": "media/2026-10-19/manifest.json",
+      "sha256": "79e99959da0d90a35f3f42dc87018a23414d37001c3a7e8b0a65e9a60665d199",
+      "bytes": 3298
+    },
+    {
+      "path": "media/2026-10-19/molmobot_evaluation_findings.png",
+      "sha256": "6c97f6419ba0edd5687a741e43f1bf2a9985e2c1e06ac7697e180c9892f726f9",
+      "bytes": 175592
+    },
+    {
+      "path": "media/2026-10-19/molmobot_original_multitask_results.png",
+      "sha256": "903fe195595885efe932768052d776dddfe2633511136e6da6f7a597af40a50f",
+      "bytes": 122632
+    },
+    {
+      "path": "media/2026-10-19/slide02_opening_and_grasp_results_table.png",
+      "sha256": "c3e0617c40f190ed6b2f3987eed13d8e422a5ee7da444a3305387bd63ef3ba4f",
+      "bytes": 100309
+    },
+    {
+      "path": "media/2026-10-19/slide03_push_and_pull_have_different_failure_patterns_table.png",
+      "sha256": "52cfeca24a399aac9cb99b15727d2fd06d57b8a77cb3a9694e60c03a97a6721d",
+      "bytes": 81244
+    },
+    {
+      "path": "media/2026-10-19/slide04_expert_recordings_and_grasp_continuity_table.png",
+      "sha256": "915bac4ffc21e48b6fb58030a5462ff4fe2b181fe26493b1cc61d0a3baa89bea",
+      "bytes": 71499
+    },
+    {
+      "path": "media/2026-10-19/tables.json",
+      "sha256": "c2747b2d260a80aa595a9358897b724abad50529d01060f605ae1d31fd389b4c",
+      "bytes": 3133
+    },
+    {
+      "path": "media/README.md",
+      "sha256": "6aee6c47835dc455018acd1c161f8e9c1bd2051b1d8859f86d10de7d38a86aa4",
+      "bytes": 1386
+    },
+    {
+      "path": "media/failure/README.md",
+      "sha256": "06972f71b656a0c69cf4ce0145b85b3bbc71d3968e054b18d5d72a8a2756f96e",
+      "bytes": 5525
+    },
+    {
+      "path": "media/failure/episode_000_house_1_failure_comparison.mp4",
+      "sha256": "79285fd98532533636fa6568f34dfeb9742114aad09828621ad8e343ce121ea0",
+      "bytes": 1102419
+    },
+    {
+      "path": "media/failure/episode_003_house_1_failure_comparison.mp4",
+      "sha256": "59eed055eeaa27994c5aa9ec0f56cf8018556be8611ed866a0de3b592f8be67d",
+      "bytes": 5459268
+    },
+    {
+      "path": "media/failure/episode_004_house_1_failure_comparison.mp4",
+      "sha256": "1a250e5747d16e2613932b63c3688c26291454dd7be7b260aac7833097f17058",
+      "bytes": 2131046
+    },
+    {
+      "path": "media/failure/episode_005_house_13_failure_comparison.mp4",
+      "sha256": "1fe10460e387b9fe8a1d46fcd9cb9624b564486f5ffb6a972426b816c9482235",
+      "bytes": 11652014
+    },
+    {
+      "path": "media/failure/episode_006_house_13_failure_comparison.mp4",
+      "sha256": "2150c308a6c5cd8143a8d403d7a7b4b4fba6888e3178f8262bd1d37ad2cb1ed2",
+      "bytes": 2155194
+    },
+    {
+      "path": "media/failure/episode_009_house_15_failure_comparison.mp4",
+      "sha256": "d65617af0070144336958a1da4831056e5dc17e16ffad1741a20a98ec2176841",
+      "bytes": 1587492
+    },
+    {
+      "path": "media/failure/episode_010_house_15_failure_comparison.mp4",
+      "sha256": "fd8a0dc85ff9f793768cb8c24609d55d7042f97e4a0ab258b84864237e74e129",
+      "bytes": 2602374
+    },
+    {
+      "path": "media/failure/episode_011_house_16_failure_comparison.mp4",
+      "sha256": "fe9778fe51aa5de5251b49c2e0abf4a90792a6bb7342f9e7fbd613278e19242f",
+      "bytes": 3502183
+    },
+    {
+      "path": "media/failure/episode_012_house_18_failure_comparison.mp4",
+      "sha256": "135f76a9a763b9cc30e59f3540df766b7ee2ce3f6b3fdbf3034f0fbb99a1135c",
+      "bytes": 1572608
+    },
+    {
+      "path": "media/failure/episode_013_house_20_failure_comparison.mp4",
+      "sha256": "e110aa5b0505100eb2e0a98f79c6e050e421e22fb5ca81363dc274ce683c2e4f",
+      "bytes": 3724992
+    },
+    {
+      "path": "media/failure/episode_014_house_20_failure_comparison.mp4",
+      "sha256": "46d4d7cca2a7e7d952234dbb73befc08916352e2c6c9440d21215185b6a2fcb8",
+      "bytes": 3999701
+    },
+    {
+      "path": "media/failure/episode_015_house_22_failure_comparison.mp4",
+      "sha256": "f6ca02df9245607a541150d9b57b03ed4edc8835c418ac4c25ea7c13c5e6814c",
+      "bytes": 1521764
+    },
+    {
+      "path": "media/failure/episode_017_house_22_failure_comparison.mp4",
+      "sha256": "4f94e6401774e8f2c78fe65c95e110d6b5f03244da1a8b2ffef1264180e13807",
+      "bytes": 1703508
+    },
+    {
+      "path": "media/failure/episode_018_house_22_failure_comparison.mp4",
+      "sha256": "4b9964b0dbbbc9d6c19b97f519da281288bfe0a5a7d580dde9172fe61cff28bf",
+      "bytes": 1300308
+    },
+    {
+      "path": "media/failure/episode_019_house_22_failure_comparison.mp4",
+      "sha256": "918714e1f131984dee67f2f072151906d3e8a3e331ed2974ed3ab1e1b349947d",
+      "bytes": 1802545
+    },
+    {
+      "path": "media/failure/episode_020_house_25_failure_comparison.mp4",
+      "sha256": "30de08403a9c7c77f2540772a111c322e58897d567fc970f46c26e65d3eee2c8",
+      "bytes": 3520608
+    },
+    {
+      "path": "media/failure/episode_021_house_25_failure_comparison.mp4",
+      "sha256": "3aa3b85a021456b7ce11f561dfe713025533b48b10f95951688a0241f261d31b",
+      "bytes": 5383936
+    },
+    {
+      "path": "media/failure/episode_023_house_25_failure_comparison.mp4",
+      "sha256": "c4020114aba7e584247631fc04f700d017c96b4c59241dc9cf5e6d5a41eff409",
+      "bytes": 2461354
+    },
+    {
+      "path": "media/failure/episode_024_house_28_failure_comparison.mp4",
+      "sha256": "08ea52a5fd55ae61a959b5226e5f8ef5d97c3ff03121c18dc3812969b48558a5",
+      "bytes": 2606973
+    },
+    {
+      "path": "media/failure/episode_025_house_3_failure_comparison.mp4",
+      "sha256": "978567227bbd1f843319a84be13652ab56af41d59700a55b78b6fedfc1fbff39",
+      "bytes": 1120835
+    },
+    {
+      "path": "media/failure/episode_026_house_3_failure_comparison.mp4",
+      "sha256": "96e58bcecff4d767612704d0ed877adff476cd275ecb02adcd45f06ff60f1896",
+      "bytes": 1501428
+    },
+    {
+      "path": "media/failure/episode_027_house_30_failure_comparison.mp4",
+      "sha256": "034611cac6e3c239b4ceb4dc32b35b8c44dc5582c170274da1a12de85cd668df",
+      "bytes": 1423483
+    },
+    {
+      "path": "media/failure/episode_028_house_30_failure_comparison.mp4",
+      "sha256": "4e0695ed5b85c19952315256c936b477fb07417c4059f7361b1c8e8e969815f8",
+      "bytes": 2773711
+    },
+    {
+      "path": "media/failure/episode_029_house_31_failure_comparison.mp4",
+      "sha256": "6e20e53ac18bddf3efc1ac2efcae058b9f90f939ff2233fa5e154926e424a609",
+      "bytes": 2908726
+    },
+    {
+      "path": "media/failure/episode_030_house_32_failure_comparison.mp4",
+      "sha256": "80f6660bc320a190c05a84cf4445d06771313be52fe48555f12dbafda895229d",
+      "bytes": 3920912
+    },
+    {
+      "path": "media/failure/episode_031_house_37_failure_comparison.mp4",
+      "sha256": "3f0fbe21c0391b29bd5b379ca8e219ccb9c32c13f4d6296fa8adaac48c428655",
+      "bytes": 3228206
+    },
+    {
+      "path": "media/failure/episode_032_house_37_failure_comparison.mp4",
+      "sha256": "355ab834445ff84fd4971e680e21f0135cd093ef6c6148fa464b84c06735e504",
+      "bytes": 3566091
+    },
+    {
+      "path": "media/failure/episode_034_house_40_failure_comparison.mp4",
+      "sha256": "860d78587400f9adeae7f1cdcc281541d4ab88448e034cff99c5ec5bdd6c7949",
+      "bytes": 2696201
+    },
+    {
+      "path": "media/failure/episode_035_house_41_failure_comparison.mp4",
+      "sha256": "b7d7181c79b12cf88aee614286d2a54b1347274f11936c948303aaa783c839c4",
+      "bytes": 8686203
+    },
+    {
+      "path": "media/failure/episode_036_house_42_failure_comparison.mp4",
+      "sha256": "390c9083c99ba82d97dae3057f6417659904da74a5b81cc334d15b5e8e4dafeb",
+      "bytes": 4069491
+    },
+    {
+      "path": "media/failure/episode_039_house_44_failure_comparison.mp4",
+      "sha256": "26cad4919c014947a41c88bb0e207d065a89ccc53078f4e50b82a5167375a1cc",
+      "bytes": 9610496
+    },
+    {
+      "path": "media/failure/episode_041_house_48_failure_comparison.mp4",
+      "sha256": "cbc8b6b81e05372350f58423d4ecab9e53ae755e4ae54728509c09b7d456f8af",
+      "bytes": 2311645
+    },
+    {
+      "path": "media/failure/episode_042_house_50_failure_comparison.mp4",
+      "sha256": "bae37c3eb338bfe3dee7a5d2df1514133b94b940ab82d10de6a776c7ab405f4a",
+      "bytes": 3052207
+    },
+    {
+      "path": "media/failure/episode_043_house_51_failure_comparison.mp4",
+      "sha256": "c0b8b9f8bf39f2b0fa5f17dc44f19e3c4b4cde92814849a3e670fde1eabf9f05",
+      "bytes": 7058371
+    },
+    {
+      "path": "media/failure/episode_046_house_55_failure_comparison.mp4",
+      "sha256": "e71a7fbca0af1d1b40427354a4a64b35cdec4f197a56d870910412904ad595f3",
+      "bytes": 4616069
+    },
+    {
+      "path": "media/failure/episode_048_house_57_failure_comparison.mp4",
+      "sha256": "8536a7e15eca50f1c61c5e905399e347896fbf6edbc1a44c58cc7444be843cbc",
+      "bytes": 4998533
+    },
+    {
+      "path": "media/failure/episode_049_house_57_failure_comparison.mp4",
+      "sha256": "26d540d2d497b6d793a61412514f8d848af7c0780a35387fcd3d1e452b3aff94",
+      "bytes": 3877764
+    },
+    {
+      "path": "media/failure/episode_051_house_59_failure_comparison.mp4",
+      "sha256": "8351713b296aec5b2b4d443f9bfc94c5b3f3484edbbdbdddb468a16e5229a21f",
+      "bytes": 3268782
+    },
+    {
+      "path": "media/failure/episode_054_house_63_failure_comparison.mp4",
+      "sha256": "8de2abf9282fe8a1bf83ef54a67ac50b63344eed6b0f0a1da0215c4e9ac6b186",
+      "bytes": 1779777
+    },
+    {
+      "path": "media/failure/episode_056_house_67_failure_comparison.mp4",
+      "sha256": "219f8f5f1b69d57986f1ac9498cde058df1ec087f3929c6fa5edb334fcf64074",
+      "bytes": 3007767
+    },
+    {
+      "path": "media/failure/episode_057_house_67_failure_comparison.mp4",
+      "sha256": "00cee1fe8c0731a0ae22d754d6524db4a46f128d5884711efb1f80bc2d76699b",
+      "bytes": 2879313
+    },
+    {
+      "path": "media/failure/episode_060_house_69_failure_comparison.mp4",
+      "sha256": "568f50b62905cdd3ac9af7797f6eb4fbd2eadbe56bc8a34af7c0c0f84fb22dd7",
+      "bytes": 1376847
+    },
+    {
+      "path": "media/failure/episode_061_house_71_failure_comparison.mp4",
+      "sha256": "a10320973ca590be3d16b3bb9744cb8cf1393e7cc2ecc8cee123579196cad416",
+      "bytes": 5072948
+    },
+    {
+      "path": "media/failure/episode_062_house_71_failure_comparison.mp4",
+      "sha256": "34ccdc5c80b20823639739d91dc7931e138ee9d2434edd335508f31a8affe0eb",
+      "bytes": 3009643
+    },
+    {
+      "path": "media/failure/episode_063_house_71_failure_comparison.mp4",
+      "sha256": "98440e59f16e8936d06194c7861ef2ce7c80aec02d1649c7c75818548bf787f4",
+      "bytes": 3762082
+    },
+    {
+      "path": "media/failure/episode_065_house_71_failure_comparison.mp4",
+      "sha256": "810ddac9bc102738ac96b647c66391fab1ad0a3f1fa331405612d5c6bc3ed668",
+      "bytes": 2561592
+    },
+    {
+      "path": "media/failure/episode_066_house_71_failure_comparison.mp4",
+      "sha256": "5de65a21b9b193eec4e29d5ca0df972db98d3fa2e49cf8bbad43d87cdd65c365",
+      "bytes": 3027689
+    },
+    {
+      "path": "media/failure/episode_067_house_71_failure_comparison.mp4",
+      "sha256": "b3a159c0ac8d41309b8f577dbe07f454ea9a384d6dcea26e74ea61b06f2c7991",
+      "bytes": 2377794
+    },
+    {
+      "path": "media/failure/episode_071_house_8_failure_comparison.mp4",
+      "sha256": "3787915444f9d0e09c8177b4706abdd79fd9f21ac2bb37a513c99eb5ba32c75a",
+      "bytes": 13496779
+    },
+    {
+      "path": "media/failure/episode_072_house_8_failure_comparison.mp4",
+      "sha256": "251be8c06b52d9fc382a6d8ff14dd4aa5534dc24e95da8d3f89269690002e579",
+      "bytes": 1885079
+    },
+    {
+      "path": "media/failure/episode_073_house_80_failure_comparison.mp4",
+      "sha256": "78b9ef59b33eb88ce4c05991376cb4867d66374ca41bd1f22d0ec59bbdbde118",
+      "bytes": 5713571
+    },
+    {
+      "path": "media/failure/episode_074_house_80_failure_comparison.mp4",
+      "sha256": "ad4e1112449ab0bfffadb3d3a775769c940d5b0cc67c896119f47765da693d68",
+      "bytes": 2985827
+    },
+    {
+      "path": "media/failure/episode_076_house_82_failure_comparison.mp4",
+      "sha256": "8e09614bebaa098de4c7ed8668473d71804b8b831620d3fda6082f9843193411",
+      "bytes": 1561875
+    },
+    {
+      "path": "media/failure/episode_077_house_84_failure_comparison.mp4",
+      "sha256": "887b49fb45e2231c02b4bc182a3ba447ba21c768c536399477c894313cbb5293",
+      "bytes": 2782775
+    },
+    {
+      "path": "media/failure/episode_081_house_85_failure_comparison.mp4",
+      "sha256": "ff4a30a434ddfc65428c8e98018575c9364cc071d08898c8fd3ae42e796dbb52",
+      "bytes": 4390078
+    },
+    {
+      "path": "media/failure/episode_082_house_86_failure_comparison.mp4",
+      "sha256": "6d3e131437a9af394d664f81474469f4cab10e05a9f44755698e2d314cfe8399",
+      "bytes": 4397831
+    },
+    {
+      "path": "media/failure/episode_083_house_86_failure_comparison.mp4",
+      "sha256": "25fba5dce0807a9dfb94bf6f3a28291622618e2b2305ef3d1bc773e9c9880c40",
+      "bytes": 4758381
+    },
+    {
+      "path": "media/failure/episode_084_house_88_failure_comparison.mp4",
+      "sha256": "35d9fbb903c11a87be5c0edf3596af31e6d5217583938012b4acbf3f07f44c99",
+      "bytes": 3484168
+    },
+    {
+      "path": "media/failure/episode_085_house_92_failure_comparison.mp4",
+      "sha256": "d7b3fa0ce1598f052ff1348290111477857ab05b6ce91dfb57f373156e3e6600",
+      "bytes": 5235044
+    },
+    {
+      "path": "media/failure/episode_086_house_92_failure_comparison.mp4",
+      "sha256": "114a0ea1498527febeca7753f1c8774ac3e7e3a67fca0a2881e96c6d815f033c",
+      "bytes": 5988204
+    },
+    {
+      "path": "media/failure/episode_087_house_92_failure_comparison.mp4",
+      "sha256": "244de1f15d4289a301cd57369e9d786754b507d5801f3507cc2fa072a15981b0",
+      "bytes": 5412071
+    },
+    {
+      "path": "media/failure/episode_088_house_92_failure_comparison.mp4",
+      "sha256": "96df1dc1560039caf345af73b79eacd3b10fc19458e449ba043b47411ac9d6b4",
+      "bytes": 3328627
+    },
+    {
+      "path": "media/gif_samples/README.md",
+      "sha256": "6e0059e35c601f36c83921458b382d27144126ee2fbd72539198ac06b0f20e22",
+      "bytes": 2341
+    },
+    {
+      "path": "media/gif_samples/episode_000_house_1_failure_excerpt_comparison.gif",
+      "sha256": "3efa10ca34d2ad929eba4631d1ac43874dedf25c1799b78ec588030668a98aef",
+      "bytes": 2413208
+    },
+    {
+      "path": "media/gif_samples/episode_001_house_1_success_opened_with_grasp_comparison.gif",
+      "sha256": "f720448838e33a70b67b87f7702de84528a4034b2667c9a4fb0e55e50c0d83b7",
+      "bytes": 6183041
+    },
+    {
+      "path": "media/gif_samples/episode_008_house_15_success_opened_without_grasp_comparison.gif",
+      "sha256": "a9df0e21f518227bcb375bbae096b03a3570dc146c1642f5b56916058c6503c9",
+      "bytes": 6970682
+    },
+    {
+      "path": "media/gif_samples/episode_022_house_25_success_opened_without_grasp_comparison.gif",
+      "sha256": "0c667bd5680347a4c2577339f307d909b2c0efcfef1d910423e59cd75444b0a7",
+      "bytes": 4995173
+    },
+    {
+      "path": "media/gif_samples/episode_033_house_38_success_opened_without_grasp_comparison.gif",
+      "sha256": "d04fbed545ba6c0f042b4cce725961064a38cc6040cf818c42c885e3cbaa6d05",
+      "bytes": 15510755
+    },
+    {
+      "path": "media/gif_samples/manifest.json",
+      "sha256": "060cbb00242d8110d1519730bc518a099e187bb3c0e3ce700c05cbc71eee4bc1",
+      "bytes": 2356
+    },
+    {
+      "path": "media/grasp_index.tsv",
+      "sha256": "397c8266b7911c58c244ce9def4fd17999a6fc228d133f6754edc405c3030575",
+      "bytes": 8768
+    },
+    {
+      "path": "media/grasp_summary.json",
+      "sha256": "c3e5828efc283f1bfcf7bc5ce96ee82c404632396d82225f5c75be170c08f93d",
+      "bytes": 431
+    },
+    {
+      "path": "media/manifest.json",
+      "sha256": "40e1f306b2914abdb675c3489c593b0d26f798eb6ceb18463b925bce43e42eff",
+      "bytes": 114107
+    },
+    {
+      "path": "media/success/README.md",
+      "sha256": "43e992cf3d1dcc3828dd1889a036ff39bc0bed5cc076c0b4b66dbc74208f0aa4",
+      "bytes": 167
+    },
+    {
+      "path": "media/success/opened_with_grasp/README.md",
+      "sha256": "7a54aa5484b3e934730657ced07c05848bae128b323ff733a9fb6e8d61fa7675",
+      "bytes": 130
+    },
+    {
+      "path": "media/success/opened_with_grasp/episode_001_house_1_success_opened_with_grasp_comparison.mp4",
+      "sha256": "35447644fea72f1f8d114a73a03a017a6f111bf713ec8183d50dc71e7a457eb3",
+      "bytes": 555696
+    },
+    {
+      "path": "media/success/opened_without_grasp/README.md",
+      "sha256": "80a173a3bae044dbc0a6c89ff92a4b18640bb8a77ce48162c8e7d6b06ad8ee78",
+      "bytes": 2994
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_002_house_1_success_opened_without_grasp_comparison.mp4",
+      "sha256": "b610ac9efab03ce6af2c286605f73659bcc2392556f162a6b6e82158d726405b",
+      "bytes": 528811
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_007_house_13_success_opened_without_grasp_comparison.mp4",
+      "sha256": "0e837417ab8a1d09728ab0d1b9e23217cf54b4971f05dab7b14193a080032cc4",
+      "bytes": 2965747
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_008_house_15_success_opened_without_grasp_comparison.mp4",
+      "sha256": "8497ae0c671eda5c2ca05cb20ecb8667220cc6335a5f16ce0896d2677518fcfc",
+      "bytes": 651660
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_016_house_22_success_opened_without_grasp_comparison.mp4",
+      "sha256": "109c85abc17f6c2b720b28bf39d9a0f690727899abdd0ad9aadda6b0e415cc7b",
+      "bytes": 1315691
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_022_house_25_success_opened_without_grasp_comparison.mp4",
+      "sha256": "5f379a10c900318d9d98a2ddc3765aa24831a8de23d94ca5b7aae6806917c314",
+      "bytes": 508735
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_033_house_38_success_opened_without_grasp_comparison.mp4",
+      "sha256": "6926330632f551a689149dcf5bf8fdadec7b3d6e9fc0941eda2772a494a2067b",
+      "bytes": 2107726
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_037_house_43_success_opened_without_grasp_comparison.mp4",
+      "sha256": "a74decd3797de3add52b8d1c61393766ebf44ef4d5b4515ddba76bea5f0f3603",
+      "bytes": 473945
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_038_house_43_success_opened_without_grasp_comparison.mp4",
+      "sha256": "10d970dc08258a31bba2f4086a015ec4707be8e0b4efcfc4220d954381bce964",
+      "bytes": 977362
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_040_house_48_success_opened_without_grasp_comparison.mp4",
+      "sha256": "9d25b8881253ceb5e2bb096a40206836d613274eefad96c39f23191a621d6914",
+      "bytes": 506487
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_044_house_55_success_opened_without_grasp_comparison.mp4",
+      "sha256": "9eee42bbbebd7a6a1b28b6ac0e38957e9a6a501a470ea86c890d37de574ec3fa",
+      "bytes": 549458
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_045_house_55_success_opened_without_grasp_comparison.mp4",
+      "sha256": "06929a574a08c629e78fc77cd57acd060ec2c4f8cd06ca6460df61c4b64c15b3",
+      "bytes": 939396
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_047_house_55_success_opened_without_grasp_comparison.mp4",
+      "sha256": "c05d6f400174be232f5befa7d31b26c6788303e48b1176fb18d8a4f173629e30",
+      "bytes": 2549390
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_050_house_59_success_opened_without_grasp_comparison.mp4",
+      "sha256": "45f12435ea6a3d33d9d9b281cb6c85591a0af95aaebdde7233faccca70ec0f0b",
+      "bytes": 916049
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_052_house_60_success_opened_without_grasp_comparison.mp4",
+      "sha256": "02dc776372ac88d817cb76c9895a0a17d6a57474ac9cc05c715745b5b281c841",
+      "bytes": 1006781
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_053_house_60_success_opened_without_grasp_comparison.mp4",
+      "sha256": "7d34d31861156548c7890fc10cb1ea8553a0b5c20b45328234c5cc5f6414787d",
+      "bytes": 2301862
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_055_house_65_success_opened_without_grasp_comparison.mp4",
+      "sha256": "71aca83476da5c649a268f9baa948d65c77f93689682756e097de260a7a74918",
+      "bytes": 1644631
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_058_house_67_success_opened_without_grasp_comparison.mp4",
+      "sha256": "1637f4535712a04fb564fe004ab2617be11cd8e30a37de3acdb981954d46bf88",
+      "bytes": 2631788
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_059_house_67_success_opened_without_grasp_comparison.mp4",
+      "sha256": "4c3e2d261c7900b41465e903db71587d31b0cdb844b9a427073ddc7edd2b1c3c",
+      "bytes": 1456035
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_064_house_71_success_opened_without_grasp_comparison.mp4",
+      "sha256": "d6425e54785c144f084cc8d6985224dba36fad20048d11f628e0b9f5a2d1dbac",
+      "bytes": 3366125
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_068_house_72_success_opened_without_grasp_comparison.mp4",
+      "sha256": "b5c43e7470ffd670aae7ae06353da774846ff688231be7c15014153dbecb9ba2",
+      "bytes": 4227312
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_069_house_74_success_opened_without_grasp_comparison.mp4",
+      "sha256": "313c772f83fbff3772b378dbc2ebffc3d2f7f52f17a4fe3f7372f25758498767",
+      "bytes": 2837046
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_070_house_8_success_opened_without_grasp_comparison.mp4",
+      "sha256": "b7b8f74e5fe0ba5f7924a4c7816ec7d4e04da10eb5cacf85dfeb38491c18a70c",
+      "bytes": 1257724
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_075_house_82_success_opened_without_grasp_comparison.mp4",
+      "sha256": "2c0f7660c01ccb1e1e3dd446dbe9ca7b35c1d31b14a71c0b75cdc95649da1d9c",
+      "bytes": 2446285
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_078_house_85_success_opened_without_grasp_comparison.mp4",
+      "sha256": "1578bb254cc8c99117ebbf3dc68b8e80c72f68534a24b8407860662388a3f70d",
+      "bytes": 2867066
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_079_house_85_success_opened_without_grasp_comparison.mp4",
+      "sha256": "b744838093444fdb760f232f8ea2cba93f46adefa4bc44354820ce7d7a10e9d6",
+      "bytes": 1369739
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_080_house_85_success_opened_without_grasp_comparison.mp4",
+      "sha256": "54e3a743a295a9fc2fa2a926ad6161f5d545d7201c62d81d3fab39b7e49a7425",
+      "bytes": 3366804
+    },
+    {
+      "path": "media/success/opened_without_grasp/episode_089_house_92_success_opened_without_grasp_comparison.mp4",
+      "sha256": "33bc00e914b2e1d21fc7e8a30b522c28b087078e857600ff4509c919e8108b15",
+      "bytes": 1457982
+    },
+    {
+      "path": "scripts/README.md",
+      "sha256": "7dcdc7e2e1851f8c665e3ebf351ecae8945b56a6925b8871bd454df35c8bc5a8",
+      "bytes": 1717
+    },
+    {
+      "path": "scripts/export_slide_tables.py",
+      "sha256": "34b8ad8917450ab3d48a1028e68a0ee33e37331dbbac083f2c4a3777fc029dc8",
+      "bytes": 8538
+    },
+    {
+      "path": "scripts/media_bundle.py",
+      "sha256": "f87758f0b1f5c7d2b0e9023d24b6b17adee68aaa578809b003713352a43a1e74",
+      "bytes": 5202
+    }
+  ],
+  "other_cleanup_actions_reverted": false
+}

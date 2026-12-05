@@ -1,166 +1,219 @@
-# Live Robotics Lab — Setup and Compatibility Fixes
+# Live Robotics Lab Setup and Execution
 
-Verified locally: 2026-10-03. Start with [PROJECT_ENVIRONMENT.md](PROJECT_ENVIRONMENT.md) for storage, current branches, and environment ownership.
+Updated November 5, 2026. Current data: [DATASET](DATASET.md). Experiments and
+interpretation: [RESEARCH_PLAN](RESEARCH_PLAN.md). These three guides describe
+current operations; [slide history](slide_history/README.md) preserves earlier
+meeting reports, media and scripts inside the checkout.
 
-## 1. Choose the patched source versions
+## Source and Python environment
 
-For this project's working source stack, use the forked submodule commits:
+Project root: `/u/xna8aw/workspace/live-robotics-lab/LRL_project`.
 
-```text
-MolmoBot:   jinyoonok2/MolmoBot
-            3bdb8fbb976eb662f3d48331bf8ea8809ef38e58
-MolmoSpaces: jinyoonok2/molmospaces
-            685e1b18ff64aa60ab95bf07acb76c5a7b3acd51
-```
+LRL extension imports disable binary core dumps to prevent native crashes from
+filling the home quota; text error logs remain enabled. For commands that do not
+import the LRL extensions, run `ulimit -c 0` inside the job script before Python.
 
-Both pins include documentation-only updates after the working implementation commits (MolmoBot `9c2ebfa`, MolmoSpaces `fabf2af`). Both forks use `rby1-compatible`. Their self-contained records provide baseline commits, retained fixes, exact source reconstruction, paired installation, and benchmark verification:
+| Submodule | Exact compatibility commit |
+| --- | --- |
+| `jinyoonok2/MolmoBot` | `3bdb8fbb976eb662f3d48331bf8ea8809ef38e58` |
+| `jinyoonok2/molmospaces` | `685e1b18ff64aa60ab95bf07acb76c5a7b3acd51` |
 
-- [MolmoBot changes and reproduction](../MolmoBot/FORK_CHANGES.md)
-- [MolmoSpaces changes and reproduction](../molmospaces/FORK_CHANGES.md)
+The pins include documentation after runtime commits `9c2ebfa` and `fabf2af`.
+Use both forks together. Inspect Git state before changing checkouts. The
+compatibility patches cover RB-Y1 body IDs/contact roots, legacy benchmark
+schemas/paths, constructor/API compatibility and rendering/assets helpers.
+Details and source reconstruction are maintained in the submodules' root
+`FORK_CHANGES.md`. Custom navigation, recovery and training adapters belong in
+`lrl_molmospaces_extensions`, not as new framework defaults.
 
-In a fresh clone of `https://github.com/jinyoonok2/LRL_project.git`, initialize submodules and inspect the recorded revisions:
-
-```bash
-git submodule update --init --recursive
-git submodule status
-git -C MolmoBot rev-parse HEAD
-git -C molmospaces rev-parse HEAD
-```
-
-If reproducing this dated snapshot in a clean clone, explicitly select the two commits above. Do not switch or reset the existing dirty workspace to follow this recipe.
-
-```bash
-git -C MolmoBot checkout 3bdb8fbb976eb662f3d48331bf8ea8809ef38e58
-git -C molmospaces checkout 685e1b18ff64aa60ab95bf07acb76c5a7b3acd51
-```
-
-For a reconstruction from original upstream source, MolmoBot's `MolmoBot/pyproject.toml` pins MolmoSpaces to `cd23becebcf72dd93a4aa5872a60802d5eff03ef`. Start from that MolmoSpaces base and port the compatibility fixes below. Installing that upstream pin alone omits our patches. Using arbitrary latest versions has not been validated here. The exact patched fork commits are the preferred reference.
-
-## 2. Reuse the installed environment
-
-Run from `/u/xna8aw/workspace/live-robotics-lab/LRL_project`:
+Existing interpreter:
+`/u/xna8aw/workspace/live-robotics-lab/envs/mlspaces/bin/python`.
+Observed versions: Python 3.11.15, torch 2.7.1+cu128, torchvision 0.22.1+cu128,
+MuJoCo 3.4.0, transformers 4.57.1, pydantic 2.13.4. This is a partial snapshot,
+not a tested clean lockfile. cuRobo installed source is
+`allenai/curobo@87e857d46fa5398f268c7f31d26566351be8671d`; the optional framework
+extra requests a different commit. Do not reinstall over the working environment.
 
 ```bash
+cd /u/xna8aw/workspace/live-robotics-lab/LRL_project
 module load miniforge/25.3.1-py3.12 cuda/12.8.1 gcc/12.4.0
 source "$(conda info --base)/etc/profile.d/conda.sh"
 conda activate /u/xna8aw/workspace/live-robotics-lab/envs/mlspaces
-```
-
-Batch scripts using `set -u` should temporarily disable it around module/Conda activation, as the existing wrappers do. Installed Python/PyTorch versions and cuRobo provenance are recorded in the environment guide. Python 3.11 and the CUDA 12.8 PyTorch build are the current stack.
-
-On a fresh machine, create a separate Python 3.11 environment. Install MolmoSpaces with its MuJoCo extra and MolmoBot using their package requirements, then install the local patched MolmoSpaces last:
-
-```bash
-python -m pip install -e './molmospaces[mujoco]'
-python -m pip install -e './MolmoBot/MolmoBot[eval,train]'
-python -m pip install -e './molmospaces[mujoco]'
-python -m pip check
-```
-
-MolmoBot declares a Git dependency on upstream MolmoSpaces, so installation can replace the patched package. Reinstalling the local checkout and checking import paths is essential. These commands describe package wiring; they are not a tested full environment lock. Review CUDA/PyTorch and cuRobo requirements before installing into a new environment. Do not rebuild the working environment merely to follow this document.
-
-## 3. Configure local imports and rendering
-
-The runner sets these for jobs. For manual diagnostics:
-
-```bash
-export PROJECT_ROOT=/u/xna8aw/workspace/live-robotics-lab/LRL_project
-export CACHE_ROOT=/u/xna8aw/workspace/live-robotics-lab/cache
-export MLSPACES_CACHE_DIR="$CACHE_ROOT/molmo-spaces-resources"
-export MLSPACES_ASSETS_DIR="$CACHE_ROOT/molmospaces/assets"
-export HF_HOME="$CACHE_ROOT/huggingface"
-export TORCH_HOME="$CACHE_ROOT/torch"
-export XDG_CACHE_HOME="$CACHE_ROOT/xdg"
-export PYTHONPATH="$PROJECT_ROOT:$PROJECT_ROOT/MolmoBot/MolmoBot:$PROJECT_ROOT/molmospaces:${PYTHONPATH:-}"
+export PYTHONPATH="$PWD:$PWD/molmospaces:$PWD/MolmoBot/MolmoBot"
+export MLSPACES_ASSETS_DIR="$PWD/molmospaces/assets"
+export MLSPACES_CACHE_DIR=/bigtemp/xna8aw/LRL/cache/molmo-spaces-resources
 export MUJOCO_GL=egl
-export PYOPENGL_PLATFORM=egl
 export MUJOCO_EGL_DEVICE_ID=0
 export JAX_PLATFORMS=cpu
-export HF_HUB_DISABLE_XET=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python -B -c 'import olmo, molmo_spaces; print(olmo.__file__); print(molmo_spaces.__file__)'
 ```
 
-Check imports before running evaluation:
+Run GPU work through Slurm. Recent jobs use account `xna8aw_base`, GPU partition
+`gpu`, and H100 constraint `h100_94gb`. Training uses 10 CPUs/200 GB host memory;
+its measured peak was approximately 84.8 GB GPU memory. Lightweight reset/render
+validation need not reserve an H100, but requires a rendering-capable allocation.
+Batch scripts should disable `set -u` around module/Conda activation if necessary.
+
+## Storage and assets
+
+Source checkpoints/cache shortcuts are under workspace `hf_models/` and `cache/`;
+heavy files live in `/bigtemp/xna8aw/LRL/` and `/bigtemp/xna8aw/nav_door/`.
+Shared datasets/media are under `/p/liverobotics/molmobot_molmospace/`.
+Do not modify shared datasets or another project's environment. Verify required
+scene, object and grasp resources before running a new task. Source pins and
+benchmark versions are different: the historical compatible native benchmark
+release was `molmospaces-bench-v2/20260327`, whereas the next experiment uses our
+recorded opening states rather than randomly sampling that release.
+
+## Training and resume
+
+The retained configs are `configs/nav_door_house_llm_20k.yaml` and
+`configs/nav_door_house_grounded_20k.yaml`. The corrected recipe is the active
+reference; the older one is retained only to reproduce the completed comparison.
+Do not resubmit into existing output directories. To prepare another authorized
+run, copy the config to a new run name/output, inspect its requests, then submit:
 
 ```bash
-python -c 'import sys, molmo_spaces, olmo; print(sys.executable); print(molmo_spaces.__file__); print(olmo.__file__)'
+../envs/mlspaces/bin/python -B scripts/submit_house_training.py --config NEW_CONFIG
+# Add --submit only when a new run is intended.
 ```
 
-Both packages should resolve to the intended local checkouts. Check GPU availability inside a Slurm GPU allocation.
+The pipeline builds an isolated linked data view, validates all videos and
+indexes, audits handle annotations, computes train-only statistics, performs
+real-input checks and an eight-update GPU preflight, then trains cumulatively
+with a common schedule and resumable optimizer/trainer state.
 
-## 4. Select benchmark resources deliberately
+Verify actual processed image identity/count, points and untruncated tokens,
+not only camera filenames. Corrected training uses three camera images plus
+frame-zero head reference, handle points, head warp, native appearance
+augmentation, eight flow times and `max_images=4`. The released maximum is 5;
+four slots preserve our four supplied images. Crop mode remains `resize`.
+The pretrained config is not a complete record of its pretraining distribution.
 
-The historical public-reproduction fix uses `molmospaces-bench-v2/20260327`. The pinned upstream `20260325_1` release was documented as lacking the required RB-Y1 benchmark directories; `20260415` was documented as unpublished when checked. Those are historical observations, not current availability checks.
+The native launcher reconstructs parts of the model config; inspect overrides
+and differences rather than assuming every checkpoint setting is inherited.
+`training/inputs.py` enforces the intended contract and saves examples/reports.
+`training/resume.py` handles absent Adam state for known unused output parameters
+without discarding trained moments; unexpected missing state fails. Do not use
+`--reset_optimizer` silently. Resume weights, moments, step/schedule, data position
+and RNG. Final 20k checkpoints are retained. Archived intermediate weight and
+optimizer shards were removed on November 19; those milestones cannot be resumed.
+A new fine-tuning experiment should normally start fresh from
+the specified original checkpoint if that is its comparison contract.
 
-| Task | Relative benchmark directory |
-|---|---|
-| Pick | `procthor-objaverse/rby1_benchmarks/pick_benchmark` |
-| Pick-and-Place | `procthor-objaverse/rby1_benchmarks/pnp_benchmark` |
-| Opening | `ithor/rby1_benchmarks/opening_benchmark` |
-| Door Opening | `procthor-10k/rby1_benchmarks/door_opening_benchmark` |
+## Large orientation experiment
 
-There is a current configuration discrepancy: `configs/rby1_eval.yaml` names `20260325_1`, while `scripts/rby1_runner.py` overrides Opening to `20260327`. Other tasks inherit the YAML version. For a fresh public reproduction, create a separate YAML config with both `benchmark_version` and `benchmark_root` set to `20260327`, and verify every resulting path. Do not assume the current local YAML implements the historical recommendation for all tasks. Do not silently retarget existing resources.
-
-Use the runner's `describe` and `--dry-run` output to check resolved paths before preparing assets or submitting jobs.
-
-## 5. Compatibility patches that made the framework work
-
-Paths in this section are relative to the named submodule. The current patched commits already contain these changes; do not apply them twice.
-
-### MolmoSpaces: benchmark loading and correct contact scoring
-
-Commit `9b5f4e1` (`Fix RB-Y1 benchmark paths and contact checks`):
-
-| File | Change and reason |
-|---|---|
-| `molmo_spaces/robots/robot_views/rby1_view.py` | Add `.id` to gripper EE and base body lookups so `root_body_id` is an integer, not a MuJoCo body view. |
-| `molmo_spaces/tasks/pick_task.py` | Map the nested RB-Y1 base ID through `data.model.body_rootid[int(base.root_body_id)]` before comparing robot/object contacts. |
-| `molmo_spaces/tasks/pick_and_place_task.py` | Use the same kinematic-tree-root mapping for release/contact checks. |
-| `molmo_spaces/tasks/json_eval_task_sampler.py` | Normalize legacy `mujoco_thor.tasks.*` class paths to `molmo_spaces.tasks.*` for importing and inferring task types. |
-| `molmo_spaces/evaluation/benchmark_schema.py` | Accept legacy single-joint start/goal positions encoded as `[value]` by unwrapping them to scalars. |
-
-The body-ID and contact-root changes correspond to the fixes recorded from upstream PR #135. Both are needed: `.id` alone does not fix comparisons against the wrong root. The upstream references recorded during debugging are MolmoBot issue `allenai/MolmoBot#9`, MolmoSpaces PR `allenai/molmospaces#135`, body-ID commit `8797f8818086174509d3a9c288eccbaf713ad532`, and contact-root commit `6ebeeb8a38a6899b583e98c5c59cb25ccab76efe`. The benchmark-version bump was associated with upstream commit `e1a2fe16`. These are historical provenance references; this guide was verified against local source rather than current upstream pages.
-
-### MolmoBot: launcher and RB-Y1 policy integration
-
-| File | Maintained changes |
-|---|---|
-| `MolmoBot/launch_scripts/run_eval.py` | Filter evaluation keyword arguments against the installed `run_evaluation` signature; add single-episode selection; preserve the config's horizon when no override is supplied; expose terminate-on-success. |
-| `MolmoBot/olmo/eval/configure_molmo_spaces.py` | Tolerate optional config fields; handle RB-Y1 arm groups in action limiting; provide multitask integration and action diagnostics; support seeded action generation; pass `task_type` to the policy base expected by the pinned MolmoSpaces API. |
-| `MolmoBot-SPOC/eval/config/rby1_eval_config.py` | Supporting offline RB-Y1 SPOC evaluation robustness. This is a separate model path from the multitask checkpoint. |
-| `MolmoBot-SPOC/eval/spoc_policy.py` | Supporting SPOC policy compatibility. |
-
-Relevant history: `40df752` (offline SPOC), `25e41bf` (multitask/launcher compatibility), `6265178` (restored terminate-on-success), `20d2296` (deterministic action sampling), `b84a58f` (restored original raw gripper outputs), and `9c2ebfa` (pass task type to the policy base).
-
-Earlier binary/inverted gripper mappings were experiments. `b84a58f` removed those mappings from the multitask policy; do not treat them as required setup fixes. The final constructor follows `9c2ebfa`, even though an earlier commit temporarily used a different base-call signature.
-
-Set `RBY1_MODEL_ACTION_SEED` or `action_generator_seed` to enable the dedicated `torch.Generator`, reset at policy reset and passed into action generation. This controls action noise, not all rendering or physics variation.
-
-### Supporting MolmoSpaces bring-up and planner changes
-
-These are useful for assets, rendering, and planner evaluation; they are distinct from the contact-scoring fix.
-
-- `f5168f3`: `molmo_spaces/env/env.py` passes `MUJOCO_EGL_DEVICE_ID` to the classic renderer; `molmo_spaces/utils/synset_utils.py` recognizes cached NLTK corpora before downloading. The commit also changes door-generation config and adds asset-preparation/teleop scripts.
-- `abcc194`: planner evaluation robustness across `configs/abstract_exp_config.py`, `data_generation/config/object_manipulation_datagen_configs.py`, `data_generation/pipeline.py`, `evaluation/eval_main.py`, `policy/solvers/curobo_pick_and_place_planner_policy.py`, and `tasks/json_eval_task_sampler.py` (all under `molmo_spaces/`).
-- `fabf2af`: restores MolmoSpaces core after moving custom long-horizon behavior into the sibling extension package. Consult [the file manifest](vla_datagen_extension_file_manifest.md) for that boundary.
-
-For the exact patches, inspect `git -C MolmoBot show COMMIT` or `git -C molmospaces show COMMIT`. The tables summarize intent; the final pinned source is authoritative.
-
-### Repeatability and success scoring
-
-MolmoBot chooses actions from rendered images and robot state in a closed loop. Small observation differences can affect later actions; seeded action noise improves repeatability without changing rendering. Planner and recorded replay provide controls because their actions do not depend on camera pixels in the same way.
-
-MolmoSpaces scores the rollout through `task.judge_success()` in `data_generation/pipeline.py`. Pick and Pick-and-Place use their task metrics; Opening checks reward against `task_success_threshold`. The policy does not decide benchmark success. Replay PnP benchmark generation in `scripts/rby1_replay_runner.py` sets the expected receptacle displacement limits: `0.15m` translation and `radians(60)` rotation.
-
-## 6. Validate before a GPU run
-
-From `LRL_project`, with the environment active:
+The current preparation uses all 168 opening starts, five yaw offsets and three
+action seeds per checkpoint. Read its `protocol.json` for exact models, paths,
+seeds and count before launching. Details of controls are in RESEARCH_PLAN.
 
 ```bash
-python scripts/rby1_runner.py describe --config configs/rby1_eval.yaml
-python scripts/rby1_runner.py eval --config configs/rby1_eval.yaml --tasks pick --indices 10 --dry-run
-python -m pip check
+PYTHONPATH=.:MolmoBot/MolmoBot ../envs/mlspaces/bin/python -B \
+  scripts/prepare_orientation_eval.py --all-starts --model-pair corrected \
+  --action-seeds 42 43 44 \
+  --output NEW_CANDIDATE_DIRECTORY
 ```
 
-These check configuration and package wiring, not model success. After choosing and verifying the benchmark config, submit a small evaluation through `scripts/sbatch_rby1_eval.sh` before a full sweep. Use `scripts/sbatch_rby1_prepare.sh` if assets need preparation.
+Candidate generation does not prove simulator validity. Reset/render validation
+must precede policy rollouts. Batch it by house, merge reports with exact coverage
+and benchmark-hash checks, then inspect images and collisions before freezing a
+shared validity mask. Never exclude difficult valid states after policy outcomes.
+The finalizer requires a complete validation report, an explicit pre-policy
+review, reasons for exclusions and zero-yaw references:
 
-Inspect episode logs, `run_info.json`, H5 files, and videos. A clean exit only means the process completed. Corrected scoring and runnable inference do not guarantee the published benchmark success rate. Keep planner/replay controls separate from learned-model evaluation.
+```bash
+../envs/mlspaces/bin/python -B scripts/finalize_orientation_eval.py \
+  --candidates CANDIDATE_DIRECTORY --review REVIEW_JSON --output NEW_ELIGIBLE_DIRECTORY
+```
+
+Review JSON fields: `validation_report` (absolute report path),
+`reviewed_before_policy_outcomes: true`, `eligible_indices` (candidate indices),
+and `exclusion_reasons` (string index to reason). An empty mask is rejected.
+A successful reset/contact scan is not an IK or reachability certificate.
+
+Use the prepared robustness submission helper to inspect validation/policy
+requests and dependencies. Full policy requests must point at finalized eligible
+benchmarks, never raw candidates. Keep one reviewed geometry set across both
+policies and all action seeds. Outputs must use a new project-owned directory.
+The generic rollout wrapper requires explicit `ORIGINAL_DOOR_BENCHMARK` and
+`ORIGINAL_DOOR_OUTPUT`; it no longer silently selects a retired benchmark.
+
+## Results, diagnostics and recovery
+
+Inspect `squeue`, `sacct`, per-episode logs and JSON, not a stale document's job
+status. Preserve checkpoint/config/source hashes and run manifests. Zero process
+errors do not imply task success. Summaries separate task failure, missing rows
+and execution errors. Native aborts may require single-thread math libraries and
+`PYTHONFAULTHANDLER=1`; do not label every interruption a model failure.
+
+Learned rollouts use `scripts/run_original_door_eval.py` with a selected benchmark
+and checkpoint; the historical filename also serves our custom opening/nav tests.
+Per-case action-sampling seeds are read from selection manifests. The physical
+reset seed is separate. Native point formatting is consistent between train and
+eval on checked samples, but image warp jitter versus nominal point mapping
+remains an inherited approximation, not pixel-exact certification.
+
+Expert recovery utilities remain implemented in `lrl_molmospaces_extensions/recovery`.
+Use `scripts/sbatch_recovery_data.sh` and the source CLI help for controlled
+inspection or collection. Restore sufficient state, choose an actual recovery
+goal and validate aligned H5/video exports. Do not import validation recoveries
+into training. No recovery-training run or unified coordinator is implemented
+by the retained inspection example.
+
+The cleanup archive and restoration manifest are described in DATASET. No
+commits, pushes or deletions of original datasets were part of cleanup.
+
+## Current robustness preparation
+
+Record: `results/robustness/opening_yaw_20261105/`. Its candidate protocol has
+840 physical states and six model/seed cases (up to 5,040 policy rollouts).
+Benchmark JSON is shared by symlink to avoid six duplicated state files.
+`execution.json` records source hashes; jobs refuse changed runtime sources.
+
+Reset-only preparation submitted: smoke `6826344`, then house-validation array
+`6826345` (12 shards, at most two GPUs) and coverage report `6826346`. These jobs
+do not load a learned policy. The merged report requires every candidate exactly
+once; no state is automatically approved from contacts alone. Check live status
+and `/bigtemp/xna8aw/nav_door/eval/robustness/opening_yaw_20261105/validation/report.json`.
+
+```bash
+# Inspect the already-submitted validation requests; do not submit duplicates.
+PYTHONPATH=.:MolmoBot/MolmoBot ../envs/mlspaces/bin/python -B \
+  scripts/submit_robustness.py --record results/robustness/opening_yaw_20261105 \
+  --stage validation
+
+# After complete reset inspection and a documented shared review:
+../envs/mlspaces/bin/python -B scripts/finalize_orientation_eval.py \
+  --candidates results/robustness/opening_yaw_20261105/candidates \
+  --review /absolute/path/to/review.json \
+  --output results/robustness/opening_yaw_20261105/eligible
+
+# Inspect policy requests after finalization. Add --submit to run them.
+PYTHONPATH=.:MolmoBot/MolmoBot ../envs/mlspaces/bin/python -B \
+  scripts/submit_robustness.py --record results/robustness/opening_yaw_20261105 \
+  --stage policy
+```
+
+Policy submission gates the full matrix on a two-episode smoke for every
+model/seed case. It caps total GPU concurrency at two, reuses smoke episodes,
+then writes per-seed/per-offset results with paired zero-yaw references.
+A complete summary requires all reviewed episodes; missing/error counts remain
+explicit if any task fails to execute. The shared validity review is complete; see the current status below.
+
+### Prequeued opening policy runs
+
+Reset validation and the shared contact/image review are complete as of
+November 8. Eight candidates with new doorway penetration were excluded;
+`eligible/validity_mask.json` freezes the remaining **832 states**, identical
+across two checkpoints and three seeds (**4,992 rollouts**).
+
+Policy smoke array `6826513` was released on November 8 after finalization. Full matrix
+`6826514` requires smoke success; report `6826515` follows. At most two GPUs run
+concurrently. Do not resubmit duplicates. The policy wrapper refuses missing
+reviews or changed source hashes. Spare array slots exit without loading a
+model, and the report uses the finalized count.
+
+Submission record: `results/robustness/opening_yaw_20261105/policy_submission.json`.
+These runs are opening-only from recorded expert-navigation handoffs. Base and
+arm actions remain available for recovery during the 1,000-step horizon.

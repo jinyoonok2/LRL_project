@@ -1,0 +1,21 @@
+{
+  "slide_date": "2026-10-02",
+  "generated_date": "2026-10-12",
+  "gif": "episode_033_house_38_expert_recovery_success_with_grasp.gif",
+  "kind": "expert_recovery_smoke_test",
+  "episode": 33,
+  "house": 38,
+  "source_frame": 388,
+  "opening_success": true,
+  "recorded_grasp_frames": 52,
+  "minimum_grasp_frames": 30,
+  "playback_speed": 1,
+  "fps": 10,
+  "frames": 115,
+  "source_videos": [
+    "/bigtemp/xna8aw/nav_door/recovery/verified_smoke_20261011/inspection/accepted/house_38/episode_00000000_head_camera_recovery_9ea760c1c5d0_attempt_00.mp4",
+    "/bigtemp/xna8aw/nav_door/recovery/verified_smoke_20261011/inspection/accepted/house_38/episode_00000000_wrist_camera_r_recovery_9ea760c1c5d0_attempt_00.mp4"
+  ],
+  "restoration_mode": "reconstructed_robot_qpos_qvel_and_target_door",
+  "purpose": "inspection_only"
+}

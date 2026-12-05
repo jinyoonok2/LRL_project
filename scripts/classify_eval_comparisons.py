@@ -13,7 +13,7 @@ from lrl_molmospaces_extensions.quality_check.opened_without_grasp import Opened
 
 
 def main():
-    root = Path(__file__).resolve().parents[1] / 'docs/slide_history/media'
+    root = Path(__file__).resolve().parents[1] / 'results/review_media'
     rows = json.loads((root / 'manifest.json').read_text())
     check = OpenedWithoutGraspCheck(root, min_grasp_frames=30)
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()

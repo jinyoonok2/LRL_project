@@ -1,0 +1,28 @@
+{
+  "restored_utc": "2026-11-08T06:44:37.194442+00:00",
+  "source_commit": "4aa392a23efac9f515655f219e5982e5df57c1fb",
+  "deleted_in_commit": "b6f133e6a574954f193a515620b7b4a3d820b511",
+  "reason": "Recovered additional historical media absent from November 5 documentation backup.",
+  "files": [
+    {
+      "path": "docs/slide_history/media/2026-09-07/shard_a_house_3.gif",
+      "sha256": "90f31f998d608984f5d329c0eea97494af29f0a4f4f66eedacf8d9b4a9cfe2d5",
+      "bytes": 5228361
+    },
+    {
+      "path": "docs/slide_history/media/2026-09-07/shard_b_house_16.gif",
+      "sha256": "5213235f21de669c9b0ec1bd2f73fc2fed1574b043498267f7a5851809ef716a",
+      "bytes": 5291695
+    },
+    {
+      "path": "docs/slide_history/media/2026-09-07/shard_d_house_55.gif",
+      "sha256": "8fbb7bc3c4ddfb58e680e79d09cc85dbbe45cc3f71312c1253da28ec189f6940",
+      "bytes": 5227004
+    },
+    {
+      "path": "docs/slide_history/media/2026-09-07/shard_e_house_69.gif",
+      "sha256": "672f41197f924707b259d95cd051f65c327186bddf47f556f2495a99cd3db99c",
+      "bytes": 5318651
+    }
+  ]
+}

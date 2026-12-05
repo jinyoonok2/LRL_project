@@ -1,0 +1,6 @@
+{
+  "episodes": 169,
+  "split": "house validation",
+  "scene_split": "train",
+  "description": "Recorded starts, model-controlled full navigation-to-door task; no expert action replay."
+}

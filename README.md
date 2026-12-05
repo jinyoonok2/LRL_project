@@ -1,52 +1,39 @@
-# Live Robotics Lab — RB-Y1 MolmoBot / MolmoSpaces
+# Live Robotics Lab — MolmoBot Navigation and Door Opening
 
-This project brings up and evaluates the released RB-Y1 MolmoBot checkpoint,
-and generates long-horizon navigation-to-door-opening demonstrations for
-fine-tuning. Custom generation, quality checking, dataset splitting, and
-rerendering live in `lrl_molmospaces_extensions/`.
+**Project scope: Live Robotics Lab (LRL).** The previous/corrected 20k runs
+fine-tune MolmoBot's language/action components on generated navigation-to-door
+demonstrations. The added pose predictor trained by job `6838322` belongs to
+the separate Part-Aware Pose project and is not one of these LRL checkpoints.
+Part2Action is a third, Panda/PartGym project. See the
+[cross-project experiment map](../../research_projects/interactive-robotics/part2action/docs/EXPERIMENT_OWNERSHIP.md).
 
-Start with these maintained guides:
+Fine-tuning and evaluating RB-Y1 navigation-to-door-opening in MolmoSpaces.
+Custom behavior lives in `lrl_molmospaces_extensions/`; the two framework
+submodules stay pinned to the documented compatibility pair.
 
-- [Project environment, storage, and repository state](docs/PROJECT_ENVIRONMENT.md)
-- [Setup, pinned commits, and compatibility fixes](docs/SETUP.md)
-- [MolmoBot fork changes and reproduction](MolmoBot/FORK_CHANGES.md)
-- [MolmoSpaces fork changes and reproduction](molmospaces/FORK_CHANGES.md)
-- [Research plan and next steps](docs/RESEARCH_PLAN.md)
-- [Extension commands](lrl_molmospaces_extensions/README.md)
+Start with the three maintained documents:
 
-The current server branch is `rby1-long-horizon-vla-training`. The only other
-project branch is `main`, synchronized to the same commit. See the environment
-guide for exact submodule commits and the cleanup record.
+- [Research plan](docs/RESEARCH_PLAN.md): verified results and next experiment.
+- [Data and retained results](docs/DATASET.md): splits, annotations, checkpoints and evidence.
+- [Setup](docs/SETUP.md): source pins, environment, training, resume and Slurm workflow.
 
-## Repository layout
+[Slide history](docs/slide_history/README.md) preserves earlier meeting reports,
+media and rendering scripts. Keep these in the repository during cleanup.
+[November 8 report](docs/slide_history/2026-11-08_corrected_model_results_and_robustness.md).
 
-- `MolmoBot/`: model, training, and evaluation submodule.
-- `molmospaces/`: simulation, assets, benchmark tasks, and planner submodule.
-- `lrl_molmospaces_extensions/`: custom long-horizon data-generation pipeline.
-- `configs/` and `scripts/`: experiment configuration and launchers.
-- `results/`: working final dataset and future baseline run shortcuts.
-- `molmobot_molmospace/`: shared project link, with `dataset/` splits and `media/` comparison videos.
-- `docs/`: current guides and historical research plans.
-- `docs/slide_history/`: dated experiment and presentation snapshots.
-- `slurm_logs/`: scheduler outputs.
+Both house-split models completed 20k updates. On 169 full-navigation validation
+episodes, the previous recipe opened 41 doors and the corrected recipe opened
+52; grasp qualification by first opening success improved from 6 to 16.
+These are complete-recipe comparisons, not point-only ablations.
 
-## Evaluation
+Next: full opening-yaw robustness across 168 starts, five orientations and three
+action-sampling seeds for the pretrained and corrected models, up to 5,040
+rollouts after a shared model-independent validity review.
 
-From this directory with the `mlspaces` environment active:
-
-```bash
-python scripts/rby1_runner.py describe --config configs/rby1_eval.yaml
-python scripts/rby1_runner.py eval --config configs/rby1_eval.yaml --tasks pick --indices 10 --dry-run
-```
-
-Check the benchmark-version discrepancy documented in the setup guide before
-submitting evaluations. A completed process does not establish task success;
-inspect episode results, H5 trajectories, and videos.
-
-Historical benchmark evaluations ran successfully after compatibility fixes,
-but Pick/PnP remained substantially below the published results. The June
-summary recorded `pick 0/30`, `pnp 1/30`, `opening 9/30`, and
-`door_opening 15/30`; these are historical results, not current measurements.
-
-The dated plans and slides explain how the research evolved. Their job status,
-file paths, and proposed next steps should be read as historical snapshots.
+`results/final` retains the 601 demonstrations. `results/training` and current
+evaluation records retain final model/config/evaluation evidence. Obsolete
+experiments were relocated to a recoverable archive outside the checkout; see
+`results/maintenance/cleanup_20261105.json`. Intermediate house-checkpoint weight
+shards were deleted on November 19 after verifying both final checkpoints;
+see `results/maintenance/archived_checkpoint_payload_cleanup_20261119.json`. Slide history
+was restored on November 8; see `results/maintenance/slide_history_restore_20261108.json`.

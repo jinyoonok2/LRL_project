@@ -1,0 +1,32 @@
+[
+  {
+    "split": "train",
+    "trajectory_index": 0,
+    "train_eval_prompt_equal": true
+  },
+  {
+    "split": "train",
+    "trajectory_index": 216,
+    "train_eval_prompt_equal": true
+  },
+  {
+    "split": "train",
+    "trajectory_index": 431,
+    "train_eval_prompt_equal": true
+  },
+  {
+    "split": "val",
+    "trajectory_index": 0,
+    "train_eval_prompt_equal": true
+  },
+  {
+    "split": "val",
+    "trajectory_index": 84,
+    "train_eval_prompt_equal": true
+  },
+  {
+    "split": "val",
+    "trajectory_index": 168,
+    "train_eval_prompt_equal": true
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-01T18:30:05.267092-05:00",
+  "expected_per_model": 169,
+  "common_completed": 117,
+  "models": {
+    "pretrained": {
+      "completed": 117,
+      "opened": 30,
+      "matched_opened": 30,
+      "matched_grasp_by_first_success": 0
+    },
+    "house_20k": {
+      "completed": 164,
+      "opened": 39,
+      "matched_opened": 30,
+      "matched_grasp_by_first_success": 6
+    }
+  },
+  "corrected_training_milestones": [
+    5000,
+    10000,
+    15000
+  ]
+}

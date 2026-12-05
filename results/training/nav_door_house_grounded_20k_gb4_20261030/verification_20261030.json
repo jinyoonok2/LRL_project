@@ -1,0 +1,87 @@
+{
+  "verified_utc": "2026-10-30T20:12:08.959233+00:00",
+  "recipe_snapshots_equal": true,
+  "submitted_source_hashes_match": {
+    "scripts/run_house_training.py": true,
+    "scripts/submit_house_training.py": true,
+    "scripts/sbatch_house_training.sh": true,
+    "lrl_molmospaces_extensions/dataset/prepare_training.py": true,
+    "scripts/train_house_molmobot.py": true,
+    "lrl_molmospaces_extensions/training/inputs.py": true,
+    "lrl_molmospaces_extensions/training/resume.py": true
+  },
+  "preparation_completed": true,
+  "annotation_counts": {
+    "train": {
+      "trajectories": 432,
+      "initial_point_available": 426,
+      "frames": 311577,
+      "visible_frames": 290513
+    },
+    "val": {
+      "trajectories": 169,
+      "initial_point_available": 165,
+      "frames": 121806,
+      "visible_frames": 111599
+    }
+  },
+  "normalization_matches_old_run": true,
+  "actual_input_audit": {
+    "samples": 6,
+    "images_each": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "tokens_each": [
+      846,
+      846,
+      846,
+      846,
+      846,
+      846
+    ]
+  },
+  "train_eval_handle_prompt_consistency": [
+    {
+      "split": "train",
+      "trajectory_index": 0,
+      "train_eval_prompt_equal": true
+    },
+    {
+      "split": "train",
+      "trajectory_index": 216,
+      "train_eval_prompt_equal": true
+    },
+    {
+      "split": "train",
+      "trajectory_index": 431,
+      "train_eval_prompt_equal": true
+    },
+    {
+      "split": "val",
+      "trajectory_index": 0,
+      "train_eval_prompt_equal": true
+    },
+    {
+      "split": "val",
+      "trajectory_index": 84,
+      "train_eval_prompt_equal": true
+    },
+    {
+      "split": "val",
+      "trajectory_index": 168,
+      "train_eval_prompt_equal": true
+    }
+  ],
+  "gpu_preflight_verified": false,
+  "limitations": [
+    "Original pretraining data/optimization recipe is not fully reconstructed.",
+    "Our image limit is 4 versus released maximum 5, preserving all four supplied images.",
+    "Vision float32 attention remains disabled from the previous memory-compatible recipe, unlike released config.",
+    "Native image warping jitters distortion coefficients; point coordinates use nominal coefficients, so formula consistency does not establish pixel-exact geometric alignment."
+  ]
+}

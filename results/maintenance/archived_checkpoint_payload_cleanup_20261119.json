@@ -1,0 +1,1142 @@
+{
+  "archive_root": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints",
+  "files": [
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336897024,
+      "mtime_ns": 1793513333123439567,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513337399448156,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513334191441713,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513333659440644,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793513334727442789,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513335263443866,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513335795444934,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793513336867447087,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513330451434200,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513330983435269,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513338079449522,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513331519436345,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793513337935449233,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793513332055437422,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793513332587438490,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793513336331446011,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336888832,
+      "mtime_ns": 1793551081519814816,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793550809223274149,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793550892379439958,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793550887499430247,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337110016,
+      "mtime_ns": 1793551052455757389,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793550901331457767,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793550901475458054,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793550893271441733,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793550922827500502,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793550979307612593,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793550997683649005,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793551043123738938,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793550961127576541,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793550942623539819,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337110016,
+      "mtime_ns": 1793551015871685020,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793551070635793318,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336905216,
+      "mtime_ns": 1793621074423207500,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621073355205558,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621071215201666,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621071751202641,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793621070155199738,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621070683200699,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793621072819204583,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793621072287203616,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793621073891206532,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621074963208482,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621076527211328,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621075495209450,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621076027210418,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793621068543196808,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793621069079197782,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793621069611198750,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336897024,
+      "mtime_ns": 1793623637096026895,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793623636564025885,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793623632820018770,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793623630680014704,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793623638528029616,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793623635492023847,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793623633356019788,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793623634960022836,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793623638208029008,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793623636028024866,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793623632284017751,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793623634424021818,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793623633888020799,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793623631216015722,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793623631752016741,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793623637632027914,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336897024,
+      "mtime_ns": 1793495713469743179,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495711973740620,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495714465744881,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495717461750007,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793495715465746592,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495711473739765,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495718921752504,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793495718457751711,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495712969742323,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495712469741468,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495713969744033,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793495717961750862,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495714965745737,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793495716961749151,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793495715965747447,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793495716461748296,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336888832,
+      "mtime_ns": 1793150427530843531,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793150433410854233,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150430522848977,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150433270853978,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793150432770853068,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150432198852028,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150431522850797,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793150430022848067,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793150220318463019,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793150426846842286,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150425846840465,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150428522845337,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150428026844434,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793150429022846247,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793150429522847157,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793150431022849887,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336897024,
+      "mtime_ns": 1793167294000505788,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167292500503130,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167292004502251,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167291504501366,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793167291004500480,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167296496510210,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167290504499594,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793167297352511727,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167293000504016,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793167293500504902,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793167294500506674,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167295496508439,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793167294996507552,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793167295996509325,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793167290008498715,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793167296992511089,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336913408,
+      "mtime_ns": 1793180984363576456,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180991315590004,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180988107583754,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180984899577501,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793180987035581666,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180985967579584,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180987571582710,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793180989175585835,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180990779588960,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180989711586880,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793180990243587916,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180983827575412,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180991527590417,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793180988639584791,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793180985431578539,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793180986503580628,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336888832,
+      "mtime_ns": 1793183439143819562,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183419403785372,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183426723798048,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183428259800709,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337110016,
+      "mtime_ns": 1793183249527491994,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183248267489825,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183247879489157,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337110016,
+      "mtime_ns": 1793183248643490472,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183282811549344,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793183264631518010,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183421487788981,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183300995580705,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183248875490872,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793183363579688788,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337110016,
+      "mtime_ns": 1793183426687797986,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793183411987772532,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_0.distcp",
+      "bytes": 3334612026,
+      "allocated_bytes": 3336897024,
+      "mtime_ns": 1793062891559744051,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_1.distcp",
+      "bytes": 3334652900,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793062890063741520,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_10.distcp",
+      "bytes": 3334716232,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793062894187748499,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_11.distcp",
+      "bytes": 3334642305,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793062894011748201,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_12.distcp",
+      "bytes": 3334794754,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793062893055746583,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_13.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793062888379738670,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_14.distcp",
+      "bytes": 3334725694,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793062887879737824,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_15.distcp",
+      "bytes": 3334766568,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793062889375740355,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_2.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793062891059743205,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_3.distcp",
+      "bytes": 3334649746,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793062890559742359,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_4.distcp",
+      "bytes": 3334665516,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793062888879739516,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_5.distcp",
+      "bytes": 3334659208,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793062892055744891,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_6.distcp",
+      "bytes": 3334731686,
+      "allocated_bytes": 3336987136,
+      "mtime_ns": 1793062892555745737,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_7.distcp",
+      "bytes": 3334427102,
+      "allocated_bytes": 3336716800,
+      "mtime_ns": 1793062887379736977,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_8.distcp",
+      "bytes": 3334752059,
+      "allocated_bytes": 3337118208,
+      "mtime_ns": 1793062886351735238,
+      "nlink": 1
+    },
+    {
+      "path": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000/model_and_optim/__0_9.distcp",
+      "bytes": 3334665423,
+      "allocated_bytes": 3336978944,
+      "mtime_ns": 1793062886883736138,
+      "nlink": 1
+    }
+  ],
+  "allocated_bytes": 533917917184,
+  "logical_bytes": 533548366590,
+  "retained": "All configs, metadata and trainer records; final step20000 checkpoints; datasets; all evaluation evidence; documentation and slide history.",
+  "status": "removed_archived_weight_and_optimizer_shards",
+  "completed_utc": "2026-11-19T07:12:46.801352+00:00",
+  "final_checkpoint_hashes_verified_before_and_after": {
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step20000": {
+      "config.yaml": "ab4b90ed83f590c51ed3d470d758611c9b925001e0064a26d7910b0cc56a64f9",
+      "model_and_optim/.metadata": "1b85dbd7af8698e570c72abcb335f9a44855a80d1b55f7f606452e2c3246d66f",
+      "train/rank0.pt": "cb9ad761f34a0769f8fd7b9e319009fec95f60db714a97d5a108055c1f6d2217"
+    },
+    "/bigtemp/xna8aw/nav_door/train/final/house/grounded_20k_gb4_20261030/model/step20000": {
+      "config.yaml": "04c31e1a9770d7c16965c85f5acfdfa09df3814a5046ede08eba6bc8cc6818b7",
+      "model_and_optim/.metadata": "71fb49d9ba66c034f1685a41096353292b2af03f0084bb4777ee67c1605ef0bb",
+      "train/rank0.pt": "301933a52f436789907f149023c9e2f10cd096966edb81b0f4ea6a6dc0323c6c"
+    }
+  }
+}

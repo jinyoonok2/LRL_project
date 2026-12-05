@@ -1,0 +1,8 @@
+[
+  {
+    "source_h5": "/bigtemp/xna8aw/nav_door/data/final/house/val/house_16/trajectories_batch_1_of_1_checkpoint_000046.h5",
+    "source_traj_key": "traj_0",
+    "source_frame": 513,
+    "reason": "Already successful at the recorded opening-phase start"
+  }
+]

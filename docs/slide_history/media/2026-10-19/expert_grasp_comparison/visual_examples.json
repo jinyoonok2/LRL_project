@@ -1,0 +1,68 @@
+[
+  {
+    "direction": "push",
+    "video": "push_expert_grasp_comparison.mp4",
+    "selection": "First sorted training/validation examples per direction with >=30 handle-contact frames through first success; illustrative, not randomly sampled.",
+    "examples": [
+      {
+        "dataset": "generated",
+        "source_h5": "/bigtemp/xna8aw/nav_door/data/final/house/train/house_10/trajectories_batch_1_of_1_checkpoint_000014.h5",
+        "traj_key": "traj_0",
+        "video": "/bigtemp/xna8aw/nav_door/data/final/house/train/house_10/episode_00000000_head_camera_batch_1_of_1_checkpoint_000014.mp4",
+        "direction": "push",
+        "start": 653,
+        "stop": 1301,
+        "anchor": 683,
+        "grasp_frames_through_first_success": 208,
+        "first_success": 1290,
+        "house": "house_10"
+      },
+      {
+        "dataset": "official",
+        "source_h5": "/p/liverobotics/molmobot_molmospace/dataset/molmobot_official/val/DoorOpeningDataGenConfig/part0/house_125/trajectories_batch_1_of_1.h5",
+        "traj_key": "traj_0",
+        "video": "/p/liverobotics/molmobot_molmospace/dataset/molmobot_official/val/DoorOpeningDataGenConfig/part0/house_125/episode_00000000_head_camera_batch_1_of_1.mp4",
+        "direction": "push",
+        "start": 50,
+        "stop": 154,
+        "anchor": 80,
+        "grasp_frames_through_first_success": 96,
+        "first_success": 153,
+        "house": "house_125"
+      }
+    ]
+  },
+  {
+    "direction": "pull",
+    "video": "pull_expert_grasp_comparison.mp4",
+    "selection": "First sorted training/validation examples per direction with >=30 handle-contact frames through first success; illustrative, not randomly sampled.",
+    "examples": [
+      {
+        "dataset": "generated",
+        "source_h5": "/bigtemp/xna8aw/nav_door/data/final/house/train/house_10/trajectories_batch_1_of_1_checkpoint_000008.h5",
+        "traj_key": "traj_0",
+        "video": "/bigtemp/xna8aw/nav_door/data/final/house/train/house_10/episode_00000000_head_camera_batch_1_of_1_checkpoint_000008.mp4",
+        "direction": "pull",
+        "start": 859,
+        "stop": 1274,
+        "anchor": 889,
+        "grasp_frames_through_first_success": 164,
+        "first_success": 1263,
+        "house": "house_10"
+      },
+      {
+        "dataset": "official",
+        "source_h5": "/p/liverobotics/molmobot_molmospace/dataset/molmobot_official/val/DoorOpeningDataGenConfig/part0/house_1487/trajectories_batch_1_of_1.h5",
+        "traj_key": "traj_0",
+        "video": "/p/liverobotics/molmobot_molmospace/dataset/molmobot_official/val/DoorOpeningDataGenConfig/part0/house_1487/episode_00000000_head_camera_batch_1_of_1.mp4",
+        "direction": "pull",
+        "start": 72,
+        "stop": 177,
+        "anchor": 102,
+        "grasp_frames_through_first_success": 97,
+        "first_success": 176,
+        "house": "house_1487"
+      }
+    ]
+  }
+]

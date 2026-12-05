@@ -1,0 +1,90 @@
+{
+  "submitted_utc": "2026-11-05T21:43:46.766833+00:00",
+  "stage": "policy",
+  "jobs": [
+    {
+      "stage": "policy-smoke",
+      "job_id": "6826513",
+      "command": [
+        "sbatch",
+        "--dependency=afterok:6826346",
+        "--kill-on-invalid-dep=yes",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--hold",
+        "--job-name=yaw-policy-smoke",
+        "--array=0-5%2",
+        "--time=02:00:00",
+        "scripts/sbatch_robustness_policy.sh",
+        "--record",
+        "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/robustness/opening_yaw_20261105",
+        "--stage",
+        "policy-smoke"
+      ]
+    },
+    {
+      "stage": "policy",
+      "job_id": "6826514",
+      "command": [
+        "sbatch",
+        "--dependency=afterok:6826513",
+        "--kill-on-invalid-dep=yes",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--job-name=yaw-policy-full",
+        "--array=0-503%2",
+        "--time=12:00:00",
+        "scripts/sbatch_robustness_policy.sh",
+        "--record",
+        "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/robustness/opening_yaw_20261105",
+        "--stage",
+        "policy"
+      ]
+    },
+    {
+      "stage": "report",
+      "job_id": "6826515",
+      "command": [
+        "sbatch",
+        "--dependency=afterany:6826514",
+        "--kill-on-invalid-dep=yes",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--partition=cpu",
+        "--cpus-per-task=2",
+        "--mem=8G",
+        "--time=00:30:00",
+        "--job-name=yaw-policy-report",
+        "scripts/sbatch_robustness_policy.sh",
+        "--record",
+        "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/robustness/opening_yaw_20261105",
+        "--stage",
+        "report"
+      ]
+    }
+  ],
+  "held_for_validity_review": true,
+  "source_sha256": {
+    "scripts/run_robustness_policy.py": "bbd91bdb67dd4a99ac3875336b2e14f278dd6e4b6e2f0b217701c5151c14e204",
+    "scripts/sbatch_robustness_policy.sh": "ff7d0bb8ecb7a67f22ab9584625c85057a9e398fe41a2dc46affa59d030c5bd0"
+  }
+}

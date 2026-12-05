@@ -19,3 +19,10 @@ slurm_logs/
 # Server-specific dataset/run shortcuts.
 results/final
 results/nav_door_point_matched/
+results/training/*/runs
+
+# Inspection-only expert recovery smoke outputs.
+results/recovery_smoke
+results/original_multitask_door_eval/
+results/molmo2_setup/
+results/molmo2_nav_open

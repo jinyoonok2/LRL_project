@@ -1,0 +1,889 @@
+{
+  "created_utc": "2026-11-05T20:00:57.659426+00:00",
+  "archive": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105",
+  "moved": [
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/original_multitask_door_eval",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/local_results/original_multitask_door_eval"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/orientation_eval",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/local_results/orientation_eval"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/molmo2_setup",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/local_results/molmo2_setup"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/recovery_smoke",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/local_results/recovery_smoke"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/single_panel_trajectory_audit_2026-09-07.single_panel_files.txt",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/single_panel_trajectory_audit_2026-09-07.single_panel_files.txt"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/TRAINING_INPUT_AUDIT.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/TRAINING_INPUT_AUDIT.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/slide_history",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/slide_history"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/GROUNDED_TRAINING_20261030.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/GROUNDED_TRAINING_20261030.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/PROJECT_ENVIRONMENT.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/PROJECT_ENVIRONMENT.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/ORIENTATION_EVALUATION.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/ORIENTATION_EVALUATION.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/single_panel_trajectory_audit_2026-09-07.json",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/single_panel_trajectory_audit_2026-09-07.json"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/RECOVERY_DATA.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/RECOVERY_DATA.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/vla_datagen_extension_file_manifest.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/vla_datagen_extension_file_manifest.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/docs/temporary_2026-10-21_orientation_robustness_training_plan.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_docs/temporary_2026-10-21_orientation_robustness_training_plan.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/PROJECT_OVERVIEW.md",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/PROJECT_OVERVIEW.md"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/rby1_diagram_images",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/rby1_diagram_images"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/training_checks",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/local_results/training_checks"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step5000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step5000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step10000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step10000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step15000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step15000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step19000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step19750",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/llm_20k_gb4_20261021/step19750"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/grounded_20k_gb4_20261030/model/step10000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step10000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/grounded_20k_gb4_20261030/model/step15000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step15000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/grounded_20k_gb4_20261030/model/step19000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/grounded_20k_gb4_20261030/model/step19750",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step19750"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/house/grounded_20k_gb4_20261030/model/step5000",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/intermediate_checkpoints/grounded_20k_gb4_20261030/step5000"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/train/final/trajectory/llm",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/superseded_trajectory_training/llm"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/superseded_evaluations/door_grasp_20261012_6715245"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/eval/original_multitask/official_validation_20261015",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/superseded_evaluations/official_validation_20261015"
+    },
+    {
+      "from": "/bigtemp/xna8aw/nav_door/eval/original_multitask/house_opening_validation_20261018_retry1",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/superseded_evaluations/house_opening_validation_20261018_retry1"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_4.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_4.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-official-door-pilot-6719737_0.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-official-door-pilot-6719737_0.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/open-match-sample-6662709.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/open-match-sample-6662709.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g3-6620103.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g3-6620103.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-all-6635342.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-all-6635342.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_6.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_6.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_13.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_13.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_1.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_1.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_14.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_14.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_3.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_3.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-val-valtraj-6597648.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-val-valtraj-6597648.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-owg-traj-llm-6645011.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-owg-traj-llm-6645011.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711722.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711722.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-all-6631720.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-all-6631720.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_8.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_8.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g0-6620100.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g0-6620100.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-smoke-6635341.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-smoke-6635341.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_8.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_8.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_1.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_1.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_16.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_16.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_3.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_3.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_11.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_11.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_4.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_4.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_6.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_6.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_4.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_4.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715245_0.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715245_0.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-owg-traj-action_expert-6645010.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-owg-traj-action_expert-6645010.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_f_6561095.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_f_6561095.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_3.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_3.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g2-6620102.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g2-6620102.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_b_6561093.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_b_6561093.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-val-traj-6617521.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-val-traj-6617521.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/open-match-sample-6662605.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/open-match-sample-6662605.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-val-g0-6620096.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-val-g0-6620096.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_8.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_8.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_f_left_6562129.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_f_left_6562129.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g1-6620101.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g1-6620101.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_1.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_1.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_6.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_6.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_10.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_10.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_5.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_5.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_7.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_7.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711728.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711728.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/open-match-all-6663072.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/open-match-all-6663072.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g0-6620114.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g0-6620114.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g0-6622304.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g0-6622304.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_2.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_2.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-train12-6597678.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-train12-6597678.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711726.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711726.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-planner-smoke-6715503.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-planner-smoke-6715503.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-base-val-6584306.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-base-val-6584306.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_9.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_9.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g2-6620106.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g2-6620106.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_9.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_9.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-smoke-6631719.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-smoke-6631719.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_e_left_6562128.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_e_left_6562128.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_a_6559731.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_a_6559731.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711724.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711724.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_0.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_0.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_15.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_15.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_2.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_2.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-valtraj-6597649.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-valtraj-6597649.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_5.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_5.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-traj-6617523.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-traj-6617523.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_7.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_7.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-llm-unshard-6620113.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-llm-unshard-6620113.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_12.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_12.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g1-6620105.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g1-6620105.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g1-6622305.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g1-6622305.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_7.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_7.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g1-6620115.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g1-6620115.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-finetuned-train-6584304.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-finetuned-train-6584304.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_0.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_0.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-nav-open-dataset-6715735.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-nav-open-dataset-6715735.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g3-6620107.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g3-6620107.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-traj-6617522.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-traj-6617522.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711732.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711732.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_b_left_6562127.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_b_left_6562127.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-nav-open-dataset-6715740.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-nav-open-dataset-6715740.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-nav-open-dataset-6715775.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-nav-open-dataset-6715775.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-trajectory-llm-6668431.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-trajectory-llm-6668431.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-smoke-6626431.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-smoke-6626431.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-door-eval-6676831.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-door-eval-6676831.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g0-6620104.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g0-6620104.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724338_0.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724338_0.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_2.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_2.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_c_kuorobot01_20260909_103824.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_c_kuorobot01_20260909_103824.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-6569203.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-6569203.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_5.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_5.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-finetuned-val-6584305.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-finetuned-val-6584305.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g2-6620102.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g2-6620102.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_3.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_3.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-owg-traj-action_expert-6645010.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-owg-traj-action_expert-6645010.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715245_0.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715245_0.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_4.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_4.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-val-traj-6617521.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-val-traj-6617521.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_shard_e_6561094.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_shard_e_6561094.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g1-6620101.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g1-6620101.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_8.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_8.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-val-g0-6620096.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-val-g0-6620096.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/open-match-sample-6662605.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/open-match-sample-6662605.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_6.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_6.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_1.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_1.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-val-valtraj-6597648.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-val-valtraj-6597648.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_3.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_3.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_14.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_14.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_1.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_1.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_13.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_13.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_6.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_6.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g3-6620103.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g3-6620103.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-all-6635342.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-all-6635342.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_4.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_4.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-official-door-pilot-6719737_0.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-official-door-pilot-6719737_0.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/open-match-sample-6662709.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/open-match-sample-6662709.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_8.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_8.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711722.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711722.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-all-6631720.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-all-6631720.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-owg-traj-llm-6645011.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-owg-traj-llm-6645011.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_8.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_8.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-smoke-6635341.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-smoke-6635341.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-g0-6620100.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-g0-6620100.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_6.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_6.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_4.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_4.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_11.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_11.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_3.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_3.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_16.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_16.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_1.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_1.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-nav-open-dataset-6715735.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-nav-open-dataset-6715735.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_0.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_0.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g1-6620115.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g1-6620115.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-finetuned-train-6584304.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-finetuned-train-6584304.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_7.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_7.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g1-6622305.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g1-6622305.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-nav-open-dataset-6715740.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-nav-open-dataset-6715740.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711732.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711732.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-traj-6617522.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-traj-6617522.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g3-6620107.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g3-6620107.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-door-eval-6676831.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-door-eval-6676831.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-smoke-6626431.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-smoke-6626431.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-trajectory-llm-6668431.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-trajectory-llm-6668431.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-nav-open-dataset-6715775.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-nav-open-dataset-6715775.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_5.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_5.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-finetuned-val-6584305.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-finetuned-val-6584305.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-6569203.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-6569203.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-final-llm-nav-eval-6687763_2.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-final-llm-nav-eval-6687763_2.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724338_0.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724338_0.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g0-6620104.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g0-6620104.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_2.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_2.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g0-6622304.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g0-6622304.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-llm-val-g0-6620114.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-llm-val-g0-6620114.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/open-match-all-6663072.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/open-match-all-6663072.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711728.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711728.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_7.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_7.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_5.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_5.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_10.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_10.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_9.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_9.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g2-6620106.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g2-6620106.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmo2-planner-smoke-6715503.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmo2-planner-smoke-6715503.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-nav-door-abcdef-base-val-6584306.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-nav-door-abcdef-base-val-6584306.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711726.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711726.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-train12-6597678.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-train12-6597678.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-recovery-smoke-6711724.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-recovery-smoke-6711724.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/lrl_nav_all_door_kuorobot01_c_to_f.log",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/lrl_nav_all_door_kuorobot01_c_to_f.log"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/slow-nav-smoke-6631719.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/slow-nav-smoke-6631719.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_9.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_9.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_12.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_12.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-g1-6620105.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-g1-6620105.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-llm-unshard-6620113.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-llm-unshard-6620113.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_7.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_7.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-finetuned-train-traj-6617523.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-finetuned-train-traj-6617523.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_5.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_5.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-abcdef-base-val-valtraj-6597649.out",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-abcdef-base-val-valtraj-6597649.out"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-original-door-grasp-6715246_2.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-original-door-grasp-6715246_2.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_15.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_15.err"
+    },
+    {
+      "from": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/molmobot-house-open-retry1-6724339_0.err",
+      "to": "/bigtemp/xna8aw/nav_door/archive/cleanup_20261105/retired_slurm_logs/molmobot-house-open-retry1-6724339_0.err"
+    }
+  ],
+  "protected": {
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step20000": {
+      "config.yaml": "ab4b90ed83f590c51ed3d470d758611c9b925001e0064a26d7910b0cc56a64f9",
+      "model_and_optim/.metadata": "1b85dbd7af8698e570c72abcb335f9a44855a80d1b55f7f606452e2c3246d66f",
+      "train/rank0.pt": "cb9ad761f34a0769f8fd7b9e319009fec95f60db714a97d5a108055c1f6d2217"
+    },
+    "/bigtemp/xna8aw/nav_door/train/final/house/grounded_20k_gb4_20261030/model/step20000": {
+      "config.yaml": "04c31e1a9770d7c16965c85f5acfdfa09df3814a5046ede08eba6bc8cc6818b7",
+      "model_and_optim/.metadata": "71fb49d9ba66c034f1685a41096353292b2af03f0084bb4777ee67c1605ef0bb",
+      "train/rank0.pt": "301933a52f436789907f149023c9e2f10cd096966edb81b0f4ea6a6dc0323c6c"
+    }
+  },
+  "documentation_backup_sha256": "1ea041ea80d03dcbabad2cf3041db87335590b1ad96350d64750126341b892c7",
+  "restoration": "Move archived paths back to their recorded original locations; restore old docs from documentation_before_cleanup.tar.gz if needed.",
+  "removed_crash_dumps": [
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.1897752",
+      "bytes": 2522329088,
+      "allocated_bytes": 1269785088,
+      "reason": "Untracked obsolete ELF core dump; no model/data content retained as experiment evidence."
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.1897894",
+      "bytes": 2495774720,
+      "allocated_bytes": 1282900480,
+      "reason": "Untracked obsolete ELF core dump; no model/data content retained as experiment evidence."
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.1899875",
+      "bytes": 2452094976,
+      "allocated_bytes": 1287086592,
+      "reason": "Untracked obsolete ELF core dump; no model/data content retained as experiment evidence."
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.2442121",
+      "bytes": 12158820352,
+      "allocated_bytes": 6435652096,
+      "reason": "Untracked obsolete ELF core dump; no model/data content retained as experiment evidence."
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.955939",
+      "bytes": 2586615808,
+      "allocated_bytes": 1270972928,
+      "reason": "Untracked obsolete ELF core dump; no model/data content retained as experiment evidence."
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.956303",
+      "bytes": 2753355776,
+      "allocated_bytes": 1375756800,
+      "reason": "Untracked obsolete ELF core dump; no model/data content retained as experiment evidence."
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.958202",
+      "bytes": 2559987712,
+      "allocated_bytes": 1312801280,
+      "reason": "Untracked obsolete ELF core dump; no model/data content retained as experiment evidence."
+    }
+  ],
+  "removed_crash_dump_allocated_bytes": 14234955264
+}

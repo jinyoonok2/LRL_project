@@ -1,0 +1,916 @@
+{
+  "source_run": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169",
+  "minimum_grasp_frames": 30,
+  "episodes": 100,
+  "outcomes": {
+    "opened_with_grasp": 41,
+    "opened_below_grasp_threshold": 36,
+    "opening_failed": 23
+  },
+  "rows": [
+    {
+      "index": 0,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_0_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_223207/house_0/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 163,
+      "recorded_grasp_frames": 75,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 100,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_100_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_230326/house_139/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 106,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 10,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_10_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_223738/house_100/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 144,
+      "recorded_grasp_frames": 61,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 110,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_110_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_230514/house_144/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 107,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 120,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_120_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_230740/house_149/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 168,
+      "recorded_grasp_frames": 71,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 130,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_130_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_3_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_230939/house_152/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 149,
+      "recorded_grasp_frames": 70,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 140,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_140_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_231135/house_153/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 151,
+      "recorded_grasp_frames": 64,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 150,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_150_push_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_231338/house_162/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 113,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 160,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_160_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_231645/house_166/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 122,
+      "recorded_grasp_frames": 49,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 170,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_170_push_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_231845/house_171/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 304,
+      "recorded_grasp_frames": 88,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 180,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_180_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_232128/house_176/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 154,
+      "recorded_grasp_frames": 72,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 190,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_190_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_232341/house_18/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 131,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 200,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_200_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_3_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_232524/house_186/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 247,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 20,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_20_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_223958/house_105/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 10,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 210,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_210_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_232812/house_188/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 142,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 220,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_220_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_3_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_233013/house_190/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 130,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 230,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_230_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_233204/house_194/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 131,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 240,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_240_push_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_233358/house_2/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 364,
+      "recorded_grasp_frames": 209,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 250,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_250_push_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_233703/house_201/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 321,
+      "recorded_grasp_frames": 63,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 260,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_260_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_233943/house_211/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 201,
+      "recorded_grasp_frames": 70,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 270,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_270_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_234206/house_217/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 122,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 280,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_280_pull_the_door_open_doorway_382ed3c32751e6380da3a04b5b218883_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_234350/house_221/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 290,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_290_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_234654/house_234/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 131,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 300,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_300_pull_the_door_open_doorway_382ed3c32751e6380da3a04b5b218883_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_234836/house_238/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 30,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_30_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_4_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_224315/house_108/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 233,
+      "recorded_grasp_frames": 99,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 310,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_310_push_the_door_open_doorway_382ed3c32751e6380da3a04b5b218883_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_235135/house_241/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 320,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_320_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_235446/house_254/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 147,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 330,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_330_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_235650/house_260/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 124,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 340,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_340_push_the_door_open_doorway_382ed3c32751e6380da3a04b5b218883_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_235826/house_27/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 350,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_350_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_3_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_000148/house_274/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 124,
+      "recorded_grasp_frames": 50,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 360,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_360_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_000335/house_277/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 185,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 370,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_370_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_000537/house_285/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 160,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 380,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_380_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_3_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_000737/house_292/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 163,
+      "recorded_grasp_frames": 54,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 390,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_390_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_000935/house_296/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 151,
+      "recorded_grasp_frames": 65,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 400,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_400_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_001126/house_300/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 163,
+      "recorded_grasp_frames": 75,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 40,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_40_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_224548/house_114/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 124,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 410,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_410_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_001320/house_309/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 130,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 420,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_420_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_001525/house_313/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 127,
+      "recorded_grasp_frames": 53,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 430,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_430_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_8/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_001718/house_32/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 142,
+      "recorded_grasp_frames": 54,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 440,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_440_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_4_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_001910/house_320/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 138,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 450,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_450_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_5/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_002122/house_323/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 51,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 460,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_460_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_3_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_002459/house_326/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 190,
+      "recorded_grasp_frames": 83,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 470,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_470_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_002701/house_334/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 13,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 480,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_480_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_003016/house_338/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 139,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 490,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_490_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_003202/house_34/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 500,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_500_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_8/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_003533/house_345/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 141,
+      "recorded_grasp_frames": 54,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 50,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_50_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_224732/house_119/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 510,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_510_push_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_003727/house_348/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 215,
+      "recorded_grasp_frames": 96,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 520,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_520_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_003944/house_352/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 147,
+      "recorded_grasp_frames": 64,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 530,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_530_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_5/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_004133/house_358/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 138,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 540,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_540_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_004333/house_361/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 55,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 550,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_550_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_004648/house_368/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 199,
+      "recorded_grasp_frames": 32,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 560,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_560_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_004926/house_370/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 129,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 570,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_570_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_005130/house_378/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 130,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 580,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_580_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_005329/house_384/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 120,
+      "recorded_grasp_frames": 46,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 590,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_590_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_005533/house_388/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 159,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 600,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_600_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_005750/house_391/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 138,
+      "recorded_grasp_frames": 51,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 60,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_60_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_225044/house_12/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 610,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_610_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_5/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_005944/house_40/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 148,
+      "recorded_grasp_frames": 67,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 620,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_620_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_010134/house_403/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 227,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 630,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_630_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_010405/house_406/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 139,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 640,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_640_push_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_8/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_010605/house_407/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 311,
+      "recorded_grasp_frames": 113,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 650,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_650_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_010904/house_415/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 162,
+      "recorded_grasp_frames": 43,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 660,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_660_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_011103/house_42/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 128,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 670,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_670_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_011256/house_423/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 36,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 680,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_680_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_011609/house_424/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 119,
+      "recorded_grasp_frames": 52,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 690,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_690_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_011754/house_428/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 139,
+      "recorded_grasp_frames": 55,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 700,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_700_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_3_2_5/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_012006/house_432/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 138,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 70,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_70_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_225405/house_125/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 157,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 710,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_710_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_5/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_012209/house_434/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 132,
+      "recorded_grasp_frames": 56,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 720,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_720_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_012352/house_44/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 156,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 730,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_730_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_012723/house_446/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 171,
+      "recorded_grasp_frames": 79,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 740,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_740_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_012924/house_448/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 133,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 750,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_750_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_7/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_013105/house_452/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 158,
+      "recorded_grasp_frames": 66,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 760,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_760_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_3_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_013321/house_457/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 148,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 770,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_770_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_013521/house_458/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 58,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 780,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_780_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_2_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_013837/house_468/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 246,
+      "recorded_grasp_frames": 128,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 790,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_790_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_014058/house_473/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 14,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 800,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_800_push_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_014453/house_483/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 7,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 80,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_80_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_225608/house_13/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 268,
+      "recorded_grasp_frames": 153,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 810,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_810_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_014840/house_488/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 142,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 820,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_820_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_10/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_015043/house_495/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 166,
+      "recorded_grasp_frames": 60,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 830,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_830_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_015245/house_497/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 188,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 840,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_840_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_2_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_015602/house_50/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 137,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 850,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_850_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_015754/house_501/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 860,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_860_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_020101/house_510/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 221,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 870,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_870_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_3/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_020404/house_511/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 142,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 880,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_880_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_020600/house_515/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 124,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 890,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_890_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_020742/house_518/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 49,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 900,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_900_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_2_2_2/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_021102/house_520/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 121,
+      "recorded_grasp_frames": 45,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 90,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_90_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260722_230115/house_136/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 163,
+      "recorded_grasp_frames": 79,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 910,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_910_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_3_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_021251/house_528/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 134,
+      "recorded_grasp_frames": 52,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 920,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_920_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_021444/house_534/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 121,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 930,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_930_pull_the_door_open_doorway_06578a8f61a612b28999ce2f14b6e2c7_1_2_7/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_021642/house_536/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 204,
+      "recorded_grasp_frames": 98,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 940,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_940_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_021855/house_538/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 105,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 950,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_950_pull_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_022031/house_541/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 51,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 960,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_960_pull_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_2_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_022410/house_546/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 137,
+      "recorded_grasp_frames": 53,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 970,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_970_push_the_door_open_doorway_fee6ea5c4766fbf3fb30edadd9ddd22a_1_2_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_022555/house_552/trajectories_batch_1_of_1.h5",
+      "opening_success": false,
+      "frames": 401,
+      "recorded_grasp_frames": 6,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 980,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_980_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_3_2_6/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_022909/house_557/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 128,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    },
+    {
+      "index": 990,
+      "checkpoint": "/u/xna8aw/workspace/live-robotics-lab/hf_models/MolmoBot-RBY1Multitask",
+      "h5": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/eval_output/baseline/rby1_eval/20260722_222751_6519169/door_opening_idx_990_push_the_door_open_doorway_eab5e0c35b69b6b3edf12d4344fecd46_1_4_4/MolmoBotRBY1DoorPlusOpenEvalConfig/20260723_023059/house_564/trajectories_batch_1_of_1.h5",
+      "opening_success": true,
+      "frames": 142,
+      "recorded_grasp_frames": 0,
+      "grasp_signal_available": true
+    }
+  ],
+  "limitations": [
+    "Historical rollout configuration and early stopping, not a new matched experiment.",
+    "Recorded grasp duration does not establish grasp-position accuracy."
+  ]
+}

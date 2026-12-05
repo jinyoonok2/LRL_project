@@ -1,0 +1,111 @@
+[
+  {
+    "slide": 2,
+    "title": "Baseline Results on Both Sets",
+    "rows": [
+      [
+        "Measure",
+        "Authors\u2019 benchmark, 100",
+        "Our opening segments, 168"
+      ],
+      [
+        "Door opened",
+        "81/100, 81.0%",
+        "140/168, 83.3%"
+      ],
+      [
+        "Opened + 30 grasp frames by first success",
+        "36/100, 36.0%",
+        "97/168, 57.7%"
+      ],
+      [
+        "Opened + 30 grasp frames over full rollout",
+        "37/100, 37.0%",
+        "109/168, 64.9%"
+      ],
+      [
+        "Did not open",
+        "19/100, 19.0%",
+        "28/168, 16.7%"
+      ]
+    ],
+    "column_fractions": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "file": "slide02_opening_and_grasp_results_table.png",
+    "markdown_source": "| Measure | Authors\u2019 benchmark, 100 | Our opening segments, 168 |\n|---|---:|---:|\n| Door opened | 81/100, 81.0% | 140/168, 83.3% |\n| Opened + 30 grasp frames by first success | 36/100, 36.0% | 97/168, 57.7% |\n| Opened + 30 grasp frames over full rollout | 37/100, 37.0% | 109/168, 64.9% |\n| Did not open | 19/100, 19.0% | 28/168, 16.7% |"
+  },
+  {
+    "slide": 3,
+    "title": "Push and Pull Have Different Failure Patterns",
+    "rows": [
+      [
+        "Measure",
+        "Push, 88 tests",
+        "Pull, 80 tests"
+      ],
+      [
+        "Door opened",
+        "84/88, 95.5%",
+        "56/80, 70.0%"
+      ],
+      [
+        "Grasp threshold by first success",
+        "46/88, 52.3%",
+        "51/80, 63.8%"
+      ],
+      [
+        "Grasp threshold over full rollout",
+        "58/88, 65.9%",
+        "51/80, 63.8%"
+      ],
+      [
+        "Did not open",
+        "4/88, 4.5%",
+        "24/80, 30.0%"
+      ]
+    ],
+    "column_fractions": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "file": "slide03_push_and_pull_have_different_failure_patterns_table.png",
+    "markdown_source": "| Measure | Push, 88 tests | Pull, 80 tests |\n|---|---:|---:|\n| Door opened | 84/88, 95.5% | 56/80, 70.0% |\n| Grasp threshold by first success | 46/88, 52.3% | 51/80, 63.8% |\n| Grasp threshold over full rollout | 58/88, 65.9% | 51/80, 63.8% |\n| Did not open | 4/88, 4.5% | 24/80, 30.0% |"
+  },
+  {
+    "slide": 4,
+    "title": "Expert Recordings and Grasp Continuity",
+    "rows": [
+      [
+        "Expert recording measure",
+        "Our generated, 601",
+        "Official validation, 197"
+      ],
+      [
+        "30 contact frames by first opening success",
+        "92.8%",
+        "98.5%"
+      ],
+      [
+        "Median contact time through first success",
+        "6.3 s",
+        "8.7 s"
+      ],
+      [
+        "Median longest continuous contact",
+        "4.4 s",
+        "8.4 s"
+      ]
+    ],
+    "column_fractions": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "file": "slide04_expert_recordings_and_grasp_continuity_table.png",
+    "markdown_source": "| Expert recording measure | Our generated, 601 | Official validation, 197 |\n|---|---:|---:|\n| 30 contact frames by first opening success | 92.8% | 98.5% |\n| Median contact time through first success | 6.3 s | 8.7 s |\n| Median longest continuous contact | 4.4 s | 8.4 s |"
+  }
+]

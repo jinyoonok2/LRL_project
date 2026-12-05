@@ -1,0 +1,20 @@
+{
+  "failed_job": "6732589",
+  "reason": "Missing optimizer state for unused transformer.ln_f.weight during resume",
+  "removed": [
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/wandb/wandb/latest-run",
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/wandb/wandb/debug.log",
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/wandb/wandb/debug-internal.log",
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/wandb/wandb/offline-run-20261027_022958-aixxcesk",
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/commands/train_to_10000.json",
+    "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/nav-house-20k-to10000-6732589.out",
+    "/u/xna8aw/workspace/live-robotics-lab/LRL_project/slurm_logs/nav-house-20k-to10000-6732589.err"
+  ],
+  "retained_checkpoint": "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step5000",
+  "retained_checkpoint_metadata_sha256": {
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step5000/config.yaml": "027dadeb082f33c55ca49415ecbdb4d6b89991624d99d30223be9f471df5f598",
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step5000/model_and_optim/.metadata": "6d2e5a56bb1be4f65b299455aedcb8c63dd256a0d1d0aa7c778a1ee82be74bfc",
+    "/bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021/model/step5000/train/rank0.pt": "19d12fe5fb3e08cd2329c4da1730e24ba0ea8ccf8bf427a1985a44a1d5d18d8e"
+  },
+  "successful_preparation_and_preflight_preserved": true
+}

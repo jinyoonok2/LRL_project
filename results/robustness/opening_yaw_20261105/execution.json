@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-05T20:06:49.611946+00:00",
+  "output": "/bigtemp/xna8aw/nav_door/eval/robustness/opening_yaw_20261105",
+  "physical_states": 840,
+  "checkpoints": 2,
+  "action_seeds": [
+    42,
+    43,
+    44
+  ],
+  "max_policy_rollouts": 5040,
+  "benchmark_sha256": "14b1e949e0ef7ec3f609830fe21920641ef3e70dae1944d4530463cc4923d876",
+  "source_sha256": {
+    "scripts/run_robustness_job.py": "5a4a1540bc197d1e35feb0c37dc483969c868e560c8c447faa16ea8daec19db8",
+    "scripts/validate_orientation_starts.py": "31aa340c7d095d7d3cbf0dbcf773070eaf5b20f7cee95ce54848468a10711c72",
+    "scripts/merge_orientation_validation.py": "055ee86cfaadc23aa59f4af11bfe88f6e0e505c9d4a8b33a91330a2baa241afe",
+    "scripts/run_original_door_eval.py": "7f30ffdbcf203322b5b344957162b469e071cba7d63e2d2d442426945a41c259",
+    "scripts/summarize_robustness.py": "479bd850d0d6bb399ad79fc07e331bd66608a5a13941eb6fe905f2473552f370",
+    "scripts/sbatch_robustness_job.sh": "5660bc41e2781cf5340bd97ac3c96da932926b41e23a916a74897079b008d887",
+    "lrl_molmospaces_extensions/configs/molmobot_eval.py": "f8b8acfa87ba02ebf3aeda7119a0cc861bc8cdf699d45d8238abf037914c98e3"
+  },
+  "validation_only_until_shared_review": true,
+  "policy_submission": "Use scripts/submit_robustness.py --stage policy only after finalizing eligible benchmarks."
+}

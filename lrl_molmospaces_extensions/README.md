@@ -133,8 +133,23 @@ Comparison export is MP4-only. To rebuild local comparisons from a completed run
 ```bash
 python scripts/make_full_validation_comparisons.py \
   --results /bigtemp/xna8aw/nav_door/eval/final/trajectory/llm/full_validation_6687763 \
-  --output docs/slide_history/media
+  --output results/review_media
 python scripts/classify_eval_comparisons.py
 ```
 
 The classifier organizes successful openings into `opened_with_grasp` and `opened_without_grasp` using 30 cumulative recorded grasp frames. Failed openings remain under `failure`. Shared dataset and videos are accessible through `molmobot_molmospace/dataset` and `molmobot_molmospace/media`.
+
+## Failed-grasp recovery collection
+
+Preview a recorded failure state without loading the simulator:
+
+```bash
+python -m lrl_molmospaces_extensions.recovery \
+  --manifest results/review_media/manifest.json --episode 33
+```
+
+The recovery controller releases the failed grasp and uses the existing cuRobo door expert to replan toward pre-grasp, retry, and open. Accepted corrections require opening plus the recorded-grasp threshold and aligned H5/videos. Inspection is the default; training exports require explicit source-partition provenance.
+
+For batch collection, use `python -m lrl_molmospaces_extensions.recovery.batch select --manifest <rollout_manifest.json> --plan <new_plan.json>` to filter candidates on CPU. Run that plan with `scripts/sbatch_recovery_batch.sh --plan <plan.json> --output <new_output> --allow-reconstruction`. The collector isolates simulator processes, keeps per-case diagnostics, supports resume, and publishes accepted continuations into a single indexed dataset. Training-purpose selection requires an explicit training source partition; existing validation rollouts remain inspection-only.
+
+See [recovery collection instructions](../docs/SETUP.md#results-diagnostics-and-recovery) for GPU submission, manually selected frames, legacy reconstruction limits, full physics snapshots, and output organization. The package separates source selection, state restoration, expert control, and validated export. No recovery-model training is launched by this command.

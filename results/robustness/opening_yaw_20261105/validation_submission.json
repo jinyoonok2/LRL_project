@@ -1,0 +1,81 @@
+{
+  "submitted_utc": "2026-11-05T20:08:38.232574+00:00",
+  "stage": "validation",
+  "jobs": [
+    {
+      "stage": "smoke",
+      "job_id": "6826344",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=a40|a100_40gb|a100_80gb|h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--job-name=yaw-reset-smoke",
+        "--time=02:00:00",
+        "scripts/sbatch_robustness_job.sh",
+        "--record",
+        "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/robustness/opening_yaw_20261105",
+        "--stage",
+        "smoke"
+      ]
+    },
+    {
+      "stage": "validation",
+      "job_id": "6826345",
+      "command": [
+        "sbatch",
+        "--dependency=afterok:6826344",
+        "--kill-on-invalid-dep=yes",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=a40|a100_40gb|a100_80gb|h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--job-name=yaw-reset-full",
+        "--array=0-11%2",
+        "--time=08:00:00",
+        "scripts/sbatch_robustness_job.sh",
+        "--record",
+        "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/robustness/opening_yaw_20261105",
+        "--stage",
+        "validation"
+      ]
+    },
+    {
+      "stage": "merge",
+      "job_id": "6826346",
+      "command": [
+        "sbatch",
+        "--dependency=afterany:6826345",
+        "--kill-on-invalid-dep=yes",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--partition=cpu",
+        "--cpus-per-task=2",
+        "--mem=8G",
+        "--time=00:30:00",
+        "--job-name=yaw-reset-report",
+        "scripts/sbatch_robustness_job.sh",
+        "--record",
+        "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/robustness/opening_yaw_20261105",
+        "--stage",
+        "merge"
+      ]
+    }
+  ]
+}

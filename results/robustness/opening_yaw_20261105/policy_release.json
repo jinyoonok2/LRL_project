@@ -1,0 +1,12 @@
+{
+  "released_utc": "2026-11-08T05:48:28.075174+00:00",
+  "command": "scontrol release 6826513",
+  "exit_code": 0,
+  "smoke_job": "6826513",
+  "full_job": "6826514",
+  "report_job": "6826515",
+  "eligible_states": 832,
+  "planned_rollouts": 4992,
+  "validity_review": "validity_review.json",
+  "status": "hold_removed_scheduler_controls_start"
+}

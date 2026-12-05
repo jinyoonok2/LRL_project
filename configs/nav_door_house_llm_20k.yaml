@@ -1,0 +1,48 @@
+run_name: nav_door_house_llm_20k_gb4_20261021
+source_dataset: /bigtemp/xna8aw/nav_door/data/final/house
+initial_checkpoint: /bigtemp/xna8aw/LRL/hf_models/MolmoBot-RBY1Multitask
+output: /bigtemp/xna8aw/nav_door/train/final/house/llm_20k_gb4_20261021
+expected_counts: {train: 432, val: 169}
+expected_houses: {train: 51, val: 12}
+training:
+  max_updates: 20000
+  stage_targets: [5000, 10000, 15000, 20000]
+  preflight_updates: 8
+  microbatch: 1
+  global_batch: 4
+  seq_len: 1024
+  num_workers: 4
+  prefetch_factor: 2
+  validation_interval: 500
+  validation_examples: 512
+  action_preset: RBY1_multitask
+  camera_preset: RBY1_full_with_head_gopro
+  action_horizon: 16
+  execute_horizon: 8
+  inputs:
+    point_prompts: false
+    extra_conditioning_image: false
+    head_camera_warp: false
+  overrides:
+    seed: 6198
+    ft_llm: true
+    ft_vit: false
+    ft_connector: false
+    optimizer.action_expert_learning_rate: 0.0001
+    optimizer.llm_learning_rate: 0.00001
+    scheduler.action_expert_t_warmup: 200
+    scheduler.llm_t_warmup: 2000
+    scheduler.alpha_f: 0.1
+    precision: amp_bf16
+    max_grad_norm: 1.0
+    model.vision_backbone.vit.float32_attention: false
+resources:
+  account: xna8aw_base
+  gpu_constraint: h100_94gb
+  train_cpus: 10
+  train_memory: 200G
+  train_time: '48:00:00'
+  preflight_time: '02:00:00'
+  prepare_cpus: 4
+  prepare_memory: 48G
+  prepare_time: '04:00:00'

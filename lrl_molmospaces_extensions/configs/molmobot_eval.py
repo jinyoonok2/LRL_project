@@ -28,3 +28,7 @@ json_sampler.TASK_CLASS_TO_SPEC_CLASS["NavToDoorOpeningTask"] = DoorOpeningTaskS
 
 class FinalTrajectoryNavDoorEvalConfig(FinalTrajectoryDoorEvalConfig):
     """Model-controlled navigation and opening from recorded validation starts."""
+
+
+class GroundedHouseNavDoorEvalConfig(MolmoBotRBY1DoorPlusOpenEvalConfig):
+    """Native handle points, reference image and warp for corrected house training."""

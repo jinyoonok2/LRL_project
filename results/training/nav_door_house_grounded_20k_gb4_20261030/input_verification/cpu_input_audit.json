@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "camera_order": [
+    "wrist_camera_r",
+    "head_camera",
+    "wrist_camera_l"
+  ],
+  "image_order": [
+    "wrist_camera_r",
+    "head_camera",
+    "wrist_camera_l",
+    "initial_head_conditioning"
+  ],
+  "max_images": 4,
+  "flow_training_timestamps": 8,
+  "max_sequence_length": 1024,
+  "rows": [
+    {
+      "split": "train",
+      "trajectory_index": 0,
+      "metadata": {
+        "file_path": "/tmp/lrl-grounded-input-check-20261030/data/train/house_41/trajectories_batch_1_of_1_checkpoint_000025.h5",
+        "traj_idx": "0",
+        "step": "712"
+      },
+      "question": "navigate to the visible door and pull the door open <points coords=\"1 1 519 422\">door_handle</points>",
+      "actual_images": 4,
+      "untruncated_tokens": 846,
+      "image_sha256": [
+        "c91ddae8dd40687f738559f910d63c2bdc973a5110dad42c670796ea90633f12",
+        "663efad4f09ac150d2ed58e07c5ed73fbb3c2440954a2b35c7e03b72a069306e",
+        "d6930b9fa1d939ce2417bf74cfb0365d47e63bd63e4b578441868dd2764243fa",
+        "154c532836f0c9d73157e71138dddba051b433af971e7803fe9c5e92dc60908d"
+      ],
+      "handle_points": [
+        [
+          0.5196022391319275,
+          0.42259109020233154
+        ]
+      ]
+    },
+    {
+      "split": "train",
+      "trajectory_index": 216,
+      "metadata": {
+        "file_path": "/tmp/lrl-grounded-input-check-20261030/data/train/house_83/trajectories_batch_1_of_1_checkpoint_000024.h5",
+        "traj_idx": "0",
+        "step": "559"
+      },
+      "question": "navigate to the visible door and pull the door open <points coords=\"1 1 323 189\">door_handle</points>",
+      "actual_images": 4,
+      "untruncated_tokens": 846,
+      "image_sha256": [
+        "35d3ec3a6b79eb28c15eef00943af315193e0c66b6417ac5c00835c7ca1ad615",
+        "bcb952c561ae65765211b8d2452f66b12054576fa1fe5a74a418ee3f7285cd63",
+        "cd15e058ea8ad00e1523522e5600af774a35c8ac2d17c486ff71fe6e8430233a",
+        "b491dcdf9f8763b5e4a77c8180eae51998733ddff6e45305fa9f4bfc01b115e1"
+      ],
+      "handle_points": [
+        [
+          0.3230631947517395,
+          0.18960165977478027
+        ]
+      ]
+    },
+    {
+      "split": "train",
+      "trajectory_index": 431,
+      "metadata": {
+        "file_path": "/tmp/lrl-grounded-input-check-20261030/data/train/house_40/trajectories_batch_1_of_1_checkpoint_000007.h5",
+        "traj_idx": "0",
+        "step": "415"
+      },
+      "question": "navigate to the visible door and push the door open <points coords=\"1 1 496 281\">door_handle</points>",
+      "actual_images": 4,
+      "untruncated_tokens": 846,
+      "image_sha256": [
+        "c444162a5139fa2a3e44288361a7a8d1562538692bac5162b65cea86f647fac3",
+        "ca5353d4559ddb6ab4cebb1df2efc5d4c1e36dfe8efa30d0a42e5215a9c6bebb",
+        "063e31c4a4c5b91b48d7db794e3d50e7d588327ebd39bd361b703a5c7234fd10",
+        "d25def8994ab853f575fef497305840be8c64191ea82c293d023b69d923152b6"
+      ],
+      "handle_points": [
+        [
+          0.4966951608657837,
+          0.28158462047576904
+        ]
+      ]
+    },
+    {
+      "split": "val",
+      "trajectory_index": 0,
+      "metadata": {
+        "file_path": "/tmp/lrl-grounded-input-check-20261030/data/val/house_86/trajectories_batch_1_of_1_checkpoint_000023.h5",
+        "traj_idx": "0",
+        "step": "2944"
+      },
+      "question": "navigate to the visible door and pull the door open <points coords=\"1 1 512 353\">door_handle</points>",
+      "actual_images": 4,
+      "untruncated_tokens": 846,
+      "image_sha256": [
+        "3bb17f26c006ee2a4b3b78fdef9c1e0fa7fe43d746760898a6b68199ea7292a4",
+        "1d1175a273d109e41850de5e2a10b64dd21f1e9bead267921aaa54ffe0277cf5",
+        "079ec8ccb3fc35a368ff03c0ceafa8124df547156d6b6b4ebabd50786747bc0e",
+        "3ee89aac0dbc8787ff602f156f50e2c0f91bc8b50b6685de0313116e3ee904cf"
+      ],
+      "handle_points": [
+        [
+          0.5129351019859314,
+          0.35386890172958374
+        ]
+      ]
+    },
+    {
+      "split": "val",
+      "trajectory_index": 84,
+      "metadata": {
+        "file_path": "/tmp/lrl-grounded-input-check-20261030/data/val/house_72/trajectories_batch_1_of_1_checkpoint_000021.h5",
+        "traj_idx": "0",
+        "step": "2"
+      },
+      "question": "navigate to the visible door and push the door open <points coords=\"1 1 474 264\">door_handle</points>",
+      "actual_images": 4,
+      "untruncated_tokens": 846,
+      "image_sha256": [
+        "ca3b0846af9e8a3f7fb5d8e4bf16ee0bdf80b9e9f8e1dd15363a5d6cd86d8f41",
+        "47f778352167fe957476b2d698493faee55de38a85af689287d85ecf7a6cc6e4",
+        "d0ae4b4d5b3fb16b7ad302563c8ddfe38f1cbb8f80372c5c4879dde68710a65f",
+        "6166b3c9269661fc7bdaf5821ca0c3b1e73a3e2ef9be64bae82973e502d03d6e"
+      ],
+      "handle_points": [
+        [
+          0.4742574691772461,
+          0.2646334767341614
+        ]
+      ]
+    },
+    {
+      "split": "val",
+      "trajectory_index": 168,
+      "metadata": {
+        "file_path": "/tmp/lrl-grounded-input-check-20261030/data/val/house_89/trajectories_batch_1_of_1_checkpoint_000011.h5",
+        "traj_idx": "0",
+        "step": "225"
+      },
+      "question": "Navigate to the visible door and push the door open <points coords=\"1 1 419 409\">door_handle</points>",
+      "actual_images": 4,
+      "untruncated_tokens": 846,
+      "image_sha256": [
+        "8bdd32549ce3248f0ebbb26bd87e900937dffa1f12f8d4a443319d7c5edc9b56",
+        "81028936d3a11b5b83f05a7e409ff65ece0b3e2fb267a39d6e6cc62bf400fee8",
+        "e90974cf4e84691bb537cfb5521da1d1a81cc8b3b8571261f09632258d691861",
+        "aa45f3d2f192957c866c0994a88b54b2f1bf2aaeae3b29ec338f042ed7d04a3b"
+      ],
+      "handle_points": [
+        [
+          0.41905370354652405,
+          0.4095756411552429
+        ]
+      ]
+    }
+  ]
+}

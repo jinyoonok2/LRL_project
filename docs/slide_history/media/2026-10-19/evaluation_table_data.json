@@ -1,0 +1,54 @@
+{
+  "source_summary": "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/summary.json",
+  "episodes": 100,
+  "opened_with_qualifying_grasp": 37,
+  "opened_below_threshold": 44,
+  "did_not_open": 19,
+  "opened_at_any_timestep": 81,
+  "benchmark_reported_success": 53,
+  "process_errors": 0,
+  "dataset_comparison": {
+    "columns": [
+      "Feature",
+      "MolmoSpaces benchmark (100 sampled episodes)",
+      "MolmoBot validation (197 trajectories)"
+    ],
+    "rows": [
+      [
+        "Starting configurations",
+        "Available",
+        "Available"
+      ],
+      [
+        "Matching scene assets",
+        "Available and working",
+        "Not yet matched"
+      ],
+      [
+        "Expert trajectories",
+        "Not located publicly",
+        "Available (H5 records)"
+      ],
+      [
+        "Expert reference videos",
+        "Not located publicly",
+        "Available"
+      ],
+      [
+        "Model rollout videos",
+        "Available (100 episodes)",
+        "None: scene setup failed"
+      ],
+      [
+        "Model opening / grasp results",
+        "Available",
+        "None: scene setup failed"
+      ],
+      [
+        "Paired expert/model comparison",
+        "Expert recordings unavailable",
+        "Blocked by scene mismatch"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "scope": "Complete recipes on identical starts/horizons; old two-view/no-point/no-warp versus new four-image/point/warp/augmentation/eight-time training.",
+  "old_20k": {
+    "episodes": 169,
+    "opened": 41,
+    "opening_rate": 0.24260355029585798,
+    "grasp_by_first_success": 6,
+    "grasp_by_first_success_rate": 0.03550295857988166,
+    "grasp_full_rollout": 14,
+    "grasp_full_rollout_rate": 0.08284023668639054
+  },
+  "corrected_20k": {
+    "episodes": 169,
+    "opened": 52,
+    "opening_rate": 0.3076923076923077,
+    "grasp_by_first_success": 16,
+    "grasp_by_first_success_rate": 0.09467455621301775,
+    "grasp_full_rollout": 21,
+    "grasp_full_rollout_rate": 0.1242603550295858
+  },
+  "paired_opening": {
+    "both": 27,
+    "old_only": 14,
+    "new_only": 25,
+    "neither": 103
+  },
+  "limitation": "Single training seed; several recipe changes. Does not isolate point conditioning or establish physical grasp closure.",
+  "opening_change_percentage_points": 6.5088757396449735
+}

@@ -1,0 +1,237 @@
+{
+  "source_summary": "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/summary.json",
+  "selection": "Purposive examples, not a representative random sample: zero-grasp pushes, post-opening grasp, borderline pull.",
+  "criterion": "At least 30 cumulative recorded grasp frames plus any recorded opening success; does not require grasp before or during opening.",
+  "all_100_direction_counts": {
+    "Push": {
+      "episodes": 50,
+      "opened": 46,
+      "opened_with_qualifying_grasp": 4,
+      "zero_grasp_openings": 36
+    },
+    "Pull": {
+      "episodes": 50,
+      "opened": 35,
+      "opened_with_qualifying_grasp": 33,
+      "zero_grasp_openings": 0
+    }
+  },
+  "samples": [
+    {
+      "index": 6,
+      "upstream_index": 731,
+      "house": 446,
+      "source": {
+        "h5_file": "/weka/prior/datasets/robomolmo/rby1_door_opening_benchmark_09FEB/DoorOpeningDataGenConfig/val/house_446/trajectories_batch_25_of_25.h5",
+        "traj_key": "traj_0",
+        "episode_length": 292,
+        "camera_system_class": "RBY1MjcfCameraSystem",
+        "source_data_date": "2026-02-10",
+        "benchmark_created_date": "2026-02-10"
+      },
+      "process_exit": 0,
+      "benchmark_reported_success": true,
+      "status": "completed",
+      "opening_success": true,
+      "grasp_qualified_success": false,
+      "grasp_frames": 0,
+      "longest_consecutive_grasp_frames": 0,
+      "frames": 1001,
+      "first_success_frame": 122,
+      "grasp_frames_through_first_success": 0,
+      "grasp_frames_after_first_success": 0,
+      "label": "opened_without_qualifying_grasp",
+      "model_h5": "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_0/episode_006/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_214424/house_446/trajectories_batch_1_of_1.h5",
+      "videos": [
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_0/episode_006/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_214424/house_446/episode_00000000_camera_follower_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_0/episode_006/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_214424/house_446/episode_00000000_head_camera_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_0/episode_006/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_214424/house_446/episode_00000000_wrist_camera_l_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_0/episode_006/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_214424/house_446/episode_00000000_wrist_camera_r_batch_1_of_1.mp4"
+      ],
+      "direction": "Push",
+      "sample_video": "episode_006_house_446_push_opened_below_grasp_threshold.mp4",
+      "clip_start_frame": 0,
+      "clip_end_frame_inclusive": 152,
+      "fps": 10,
+      "playback_speed": 1,
+      "display_cameras": [
+        "head_camera"
+      ],
+      "contact_cause": "not verified from contact-pair logging",
+      "first_grasp_frame": null,
+      "last_grasp_frame": null,
+      "sample_gif": "episode_006_house_446_push_opened_below_grasp_threshold.gif",
+      "gif": {
+        "width": 768,
+        "height": 530,
+        "frames": 153,
+        "duration_seconds": 15.3,
+        "playback_speed": 1,
+        "loop": true,
+        "bytes": 20354502
+      }
+    },
+    {
+      "index": 11,
+      "upstream_index": 1641,
+      "house": 850,
+      "source": {
+        "h5_file": "/weka/prior/datasets/robomolmo/rby1_door_opening_benchmark_09FEB/DoorOpeningDataGenConfig/val/house_850/trajectories_batch_16_of_25.h5",
+        "traj_key": "traj_1",
+        "episode_length": 280,
+        "camera_system_class": "RBY1MjcfCameraSystem",
+        "source_data_date": "2026-02-10",
+        "benchmark_created_date": "2026-02-10"
+      },
+      "process_exit": 0,
+      "benchmark_reported_success": true,
+      "status": "completed",
+      "opening_success": true,
+      "grasp_qualified_success": false,
+      "grasp_frames": 0,
+      "longest_consecutive_grasp_frames": 0,
+      "frames": 1001,
+      "first_success_frame": 245,
+      "grasp_frames_through_first_success": 0,
+      "grasp_frames_after_first_success": 0,
+      "label": "opened_without_qualifying_grasp",
+      "model_h5": "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_1/episode_011/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_233646/house_850/trajectories_batch_1_of_1.h5",
+      "videos": [
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_1/episode_011/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_233646/house_850/episode_00000000_camera_follower_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_1/episode_011/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_233646/house_850/episode_00000000_head_camera_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_1/episode_011/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_233646/house_850/episode_00000000_wrist_camera_l_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_1/episode_011/MolmoBotRBY1DoorPlusOpenEvalConfig/20261012_233646/house_850/episode_00000000_wrist_camera_r_batch_1_of_1.mp4"
+      ],
+      "direction": "Push",
+      "sample_video": "episode_011_house_850_push_opened_below_grasp_threshold.mp4",
+      "clip_start_frame": 0,
+      "clip_end_frame_inclusive": 275,
+      "fps": 10,
+      "playback_speed": 1,
+      "display_cameras": [
+        "head_camera"
+      ],
+      "contact_cause": "not verified from contact-pair logging",
+      "first_grasp_frame": null,
+      "last_grasp_frame": null,
+      "sample_gif": "episode_011_house_850_push_opened_below_grasp_threshold.gif",
+      "gif": {
+        "width": 768,
+        "height": 530,
+        "frames": 276,
+        "duration_seconds": 27.6,
+        "playback_speed": 1,
+        "loop": true,
+        "bytes": 21075337
+      }
+    },
+    {
+      "index": 41,
+      "upstream_index": 1657,
+      "house": 856,
+      "source": {
+        "h5_file": "/weka/prior/datasets/robomolmo/rby1_door_opening_benchmark_09FEB/DoorOpeningDataGenConfig/val/house_856/trajectories_batch_24_of_25.h5",
+        "traj_key": "traj_1",
+        "episode_length": 393,
+        "camera_system_class": "RBY1MjcfCameraSystem",
+        "source_data_date": "2026-02-10",
+        "benchmark_created_date": "2026-02-10"
+      },
+      "process_exit": 0,
+      "benchmark_reported_success": true,
+      "status": "completed",
+      "opening_success": true,
+      "grasp_qualified_success": false,
+      "grasp_frames": 11,
+      "longest_consecutive_grasp_frames": 8,
+      "frames": 1001,
+      "first_success_frame": 113,
+      "grasp_frames_through_first_success": 0,
+      "grasp_frames_after_first_success": 11,
+      "label": "opened_without_qualifying_grasp",
+      "model_h5": "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_4/episode_041/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_031330/house_856/trajectories_batch_1_of_1.h5",
+      "videos": [
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_4/episode_041/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_031330/house_856/episode_00000000_camera_follower_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_4/episode_041/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_031330/house_856/episode_00000000_head_camera_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_4/episode_041/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_031330/house_856/episode_00000000_wrist_camera_l_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_4/episode_041/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_031330/house_856/episode_00000000_wrist_camera_r_batch_1_of_1.mp4"
+      ],
+      "direction": "Push",
+      "sample_video": "episode_041_house_856_push_opened_below_grasp_threshold.mp4",
+      "clip_start_frame": 0,
+      "clip_end_frame_inclusive": 507,
+      "fps": 10,
+      "playback_speed": 1,
+      "display_cameras": [
+        "head_camera"
+      ],
+      "contact_cause": "not verified from contact-pair logging",
+      "first_grasp_frame": 454,
+      "last_grasp_frame": 497,
+      "sample_gif": "episode_041_house_856_push_opened_below_grasp_threshold.gif",
+      "gif": {
+        "width": 768,
+        "height": 530,
+        "frames": 508,
+        "duration_seconds": 50.8,
+        "playback_speed": 1,
+        "loop": true,
+        "bytes": 69505308
+      }
+    },
+    {
+      "index": 57,
+      "upstream_index": 1040,
+      "house": 583,
+      "source": {
+        "h5_file": "/weka/prior/datasets/robomolmo/rby1_door_opening_benchmark_09FEB/DoorOpeningDataGenConfig/val/house_583/trajectories_batch_15_of_25.h5",
+        "traj_key": "traj_1",
+        "episode_length": 361,
+        "camera_system_class": "RBY1MjcfCameraSystem",
+        "source_data_date": "2026-02-10",
+        "benchmark_created_date": "2026-02-10"
+      },
+      "process_exit": 0,
+      "benchmark_reported_success": false,
+      "status": "completed",
+      "opening_success": true,
+      "grasp_qualified_success": false,
+      "grasp_frames": 29,
+      "longest_consecutive_grasp_frames": 12,
+      "frames": 1001,
+      "first_success_frame": 205,
+      "grasp_frames_through_first_success": 29,
+      "grasp_frames_after_first_success": 0,
+      "label": "opened_without_qualifying_grasp",
+      "model_h5": "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_5/episode_057/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_085058/house_583/trajectories_batch_1_of_1.h5",
+      "videos": [
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_5/episode_057/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_085058/house_583/episode_00000000_camera_follower_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_5/episode_057/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_085058/house_583/episode_00000000_head_camera_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_5/episode_057/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_085058/house_583/episode_00000000_wrist_camera_l_batch_1_of_1.mp4",
+        "/bigtemp/xna8aw/nav_door/eval/original_multitask/door_grasp_20261012_6715245/shard_5/episode_057/MolmoBotRBY1DoorPlusOpenEvalConfig/20261013_085058/house_583/episode_00000000_wrist_camera_r_batch_1_of_1.mp4"
+      ],
+      "direction": "Pull",
+      "sample_video": "episode_057_house_583_pull_opened_below_grasp_threshold.mp4",
+      "clip_start_frame": 0,
+      "clip_end_frame_inclusive": 235,
+      "fps": 10,
+      "playback_speed": 1,
+      "display_cameras": [
+        "head_camera"
+      ],
+      "contact_cause": "not verified from contact-pair logging",
+      "first_grasp_frame": 92,
+      "last_grasp_frame": 187,
+      "sample_gif": "episode_057_house_583_pull_opened_below_grasp_threshold.gif",
+      "gif": {
+        "width": 768,
+        "height": 530,
+        "frames": 236,
+        "duration_seconds": 23.6,
+        "playback_speed": 1,
+        "loop": true,
+        "bytes": 21861979
+      }
+    }
+  ]
+}

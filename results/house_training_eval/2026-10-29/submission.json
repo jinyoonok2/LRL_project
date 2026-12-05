@@ -1,0 +1,111 @@
+{
+  "submitted_utc": "2026-10-30T03:40:55.217679+00:00",
+  "output": "/bigtemp/xna8aw/nav_door/eval/final/house/pretrained_vs_20k_20261029",
+  "jobs": [
+    {
+      "stage": "pilot",
+      "model": "pretrained",
+      "job_id": "6755530",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--job-name=house-eval-pretrained-pilot",
+        "--array=0",
+        "--time=03:00:00",
+        "--export=ALL,ORIGINAL_DOOR_BENCHMARK=/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/house_training_eval/2026-10-29/benchmark/pretrained,ORIGINAL_DOOR_OUTPUT=/bigtemp/xna8aw/nav_door/eval/final/house/pretrained_vs_20k_20261029/pretrained,ORIGINAL_DOOR_SHARD_SIZE=2",
+        "scripts/sbatch_original_door_eval.sh"
+      ]
+    },
+    {
+      "stage": "pilot",
+      "model": "house_20k",
+      "job_id": "6755531",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--job-name=house-eval-house_20k-pilot",
+        "--array=0",
+        "--time=03:00:00",
+        "--export=ALL,ORIGINAL_DOOR_BENCHMARK=/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/house_training_eval/2026-10-29/benchmark/house_20k,ORIGINAL_DOOR_OUTPUT=/bigtemp/xna8aw/nav_door/eval/final/house/pretrained_vs_20k_20261029/house_20k,ORIGINAL_DOOR_SHARD_SIZE=2",
+        "scripts/sbatch_original_door_eval.sh"
+      ]
+    },
+    {
+      "stage": "full",
+      "model": "pretrained",
+      "job_id": "6755532",
+      "command": [
+        "sbatch",
+        "--dependency=afterok:6755530:6755531",
+        "--kill-on-invalid-dep=yes",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--job-name=house-eval-pretrained-full",
+        "--array=0-16%1",
+        "--time=12:00:00",
+        "--export=ALL,ORIGINAL_DOOR_BENCHMARK=/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/house_training_eval/2026-10-29/benchmark/pretrained,ORIGINAL_DOOR_OUTPUT=/bigtemp/xna8aw/nav_door/eval/final/house/pretrained_vs_20k_20261029/pretrained,ORIGINAL_DOOR_SHARD_SIZE=10",
+        "scripts/sbatch_original_door_eval.sh"
+      ]
+    },
+    {
+      "stage": "full",
+      "model": "house_20k",
+      "job_id": "6755533",
+      "command": [
+        "sbatch",
+        "--dependency=afterok:6755530:6755531",
+        "--kill-on-invalid-dep=yes",
+        "--parsable",
+        "--account=xna8aw_base",
+        "--partition=gpu",
+        "--gres=gpu:1",
+        "--constraint=h100_94gb",
+        "--cpus-per-task=8",
+        "--mem=96G",
+        "--chdir=/u/xna8aw/workspace/live-robotics-lab/LRL_project",
+        "--output=slurm_logs/%x-%A_%a.out",
+        "--error=slurm_logs/%x-%A_%a.err",
+        "--job-name=house-eval-house_20k-full",
+        "--array=0-16%1",
+        "--time=12:00:00",
+        "--export=ALL,ORIGINAL_DOOR_BENCHMARK=/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/house_training_eval/2026-10-29/benchmark/house_20k,ORIGINAL_DOOR_OUTPUT=/bigtemp/xna8aw/nav_door/eval/final/house/pretrained_vs_20k_20261029/house_20k,ORIGINAL_DOOR_SHARD_SIZE=10",
+        "scripts/sbatch_original_door_eval.sh"
+      ]
+    }
+  ],
+  "protocol": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/results/house_training_eval/2026-10-29/benchmark/protocol.json",
+  "note": "Both pilots must pass before either full array starts. Full shard zero reuses pilot episodes.",
+  "source_sha256": {
+    "scripts/run_original_door_eval.py": "e0a4b8f889a28a42f83568172a18c6f96af77e1c40eaa27574a737a00a77441c",
+    "scripts/prepare_final_nav_eval.py": "1f23a57e64757516684350dc0965971a319c6550471c91e8ac1b2be9e920ed74",
+    "scripts/prepare_house_training_eval.py": "e98a79391e2e155d9377500a1ca5d3403df551dee327b7f77f35e8bb8a20d789",
+    "scripts/sbatch_original_door_eval.sh": "71c7ef0dd1a16426d00104876f7964c80e2dde08e3fe9824e554563bfa357b68",
+    "lrl_molmospaces_extensions/configs/molmobot_eval.py": "965b0b7ea92436f143ce4163a97b3fac1ae9e4037b0ac6de3d74e660b00a973d"
+  }
+}

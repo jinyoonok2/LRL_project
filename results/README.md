@@ -1,25 +1,26 @@
-# Dataset results
+# Current Data and Experiment Records
 
-`final/` links to `/bigtemp/xna8aw/nav_door/data/final`: the existing dataset
-with navigation matched to door-opening speed and filtered to opened-with-grasp
-trajectories. It contains 601 trajectories in two split views:
+See [DATASET](../docs/DATASET.md) for storage and [RESEARCH_PLAN](../docs/RESEARCH_PLAN.md)
+for interpretation and scale. Only current evidence/data and maintenance manifests
+are kept here; superseded experiment records are in the external recovery
+archive. [Slide history](../docs/slide_history/README.md), media and rendering
+scripts are preserved in the repository.
 
-- `final/house/train` and `final/house/val`: preserved house split, 432/169.
-- `final/trajectory/train` and `final/trajectory/val`: trajectory split, 511/90,
-  stratified by push/pull with seed 42. Houses may appear in both splits.
+| Path | Purpose |
+| --- | --- |
+| `final` | Retained 601 expert demonstrations and house/trajectory split views |
+| `benchmarks/house_opening` | 168 eligible opening starts, exact expert/frame references and exclusion |
+| `training` | Two retained final house-20k checkpoints, recipes, submissions and verification |
+| `house_training_eval/2026-10-29` | Completed pretrained/previous-20k full-navigation comparison |
+| `house_grounded_eval/2026-10-30` | Completed corrected-20k evaluation and paired comparison JSON |
+| `molmo2_nav_open` | Retained derived navigate/open annotation data for possible coordination work |
+| `robustness` | Full-scale opening-yaw preparation and subsequent validation/rollouts |
+| `maintenance/cleanup_20261105.json` | Recoverable relocation manifest and protected-checkpoint checks |
 
-Physical files live under `house/`; `trajectory/` links to those files. Pass
-`final/house` or `final/trajectory` as the training data root. Each split needs
-its own `valid_trajectory_index.json` before MolmoBot training.
-Each trajectory has an H5 file and three camera videos.
+Heavy rollout files remain under `/bigtemp/xna8aw/nav_door/eval/final/house/`.
+No source demonstrations or final comparison checkpoints were deleted.
 
-`numbered/` and `quality_check/` inside the final dataset preserve clip IDs and
-grasp selection metadata. The original, fixed-speed, and sample versions are
-retired. The retained dataset was generated before the new baseline runner;
-consolidation does not add point-marker videos or regenerate trajectories.
-
-Future baseline runs, if requested, use `results/nav_door_point_matched/RUN_ID/`
-and `/bigtemp/xna8aw/nav_door/baselines/nav_door_point_matched/RUN_ID/`, with raw,
-recordings, dataset, resolved configuration, and stage manifest in each run.
-
-Shared team resources are available through `../molmobot_molmospace/`: `dataset/` includes both split policies, and `media/` includes grasp-classified comparison MP4s.
+Current robustness record: `robustness/opening_yaw_20261105/`. Candidates have
+840 physical states shared across two checkpoints and three action seeds, up
+to 5,040 rollouts. Reset smoke 6826344 gates 12 house-validation shards 6826345;
+merge/report 6826346 checks exact state coverage. The November 8 shared review excluded eight doorway-penetrating starts, leaving 832 states and 4,992 rollouts. See `validity_review.json` and `eligible/` in the record. Policy smokes 6826513 were released on November 8 after finalization; full matrix 6826514 follows smoke success, with report 6826515 afterward.

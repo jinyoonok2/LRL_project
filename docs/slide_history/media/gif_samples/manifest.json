@@ -1,0 +1,86 @@
+[
+  {
+    "index": 1,
+    "house": 1,
+    "gif": "episode_001_house_1_success_opened_with_grasp_comparison.gif",
+    "source_mp4": "../success/opened_with_grasp/episode_001_house_1_success_opened_with_grasp_comparison.mp4",
+    "grasp_label": "opened_with_grasp",
+    "grasp_frames": 69,
+    "min_grasp_frames": 30,
+    "speed": 2,
+    "fps": 10,
+    "excerpt": false,
+    "source_ranges_seconds": "full",
+    "duration_ms": 17500,
+    "bytes": 6183041
+  },
+  {
+    "index": 22,
+    "house": 25,
+    "gif": "episode_022_house_25_success_opened_without_grasp_comparison.gif",
+    "source_mp4": "../success/opened_without_grasp/episode_022_house_25_success_opened_without_grasp_comparison.mp4",
+    "grasp_label": "opened_without_grasp",
+    "grasp_frames": 0,
+    "min_grasp_frames": 30,
+    "speed": 2,
+    "fps": 10,
+    "excerpt": false,
+    "source_ranges_seconds": "full",
+    "duration_ms": 11600,
+    "bytes": 4995173
+  },
+  {
+    "index": 0,
+    "house": 1,
+    "gif": "episode_000_house_1_failure_excerpt_comparison.gif",
+    "source_mp4": "../failure/episode_000_house_1_failure_comparison.mp4",
+    "grasp_label": "did_not_open",
+    "grasp_frames": 0,
+    "min_grasp_frames": 30,
+    "speed": 2,
+    "fps": 10,
+    "excerpt": true,
+    "source_ranges_seconds": [
+      [
+        0,
+        16
+      ],
+      [
+        192,
+        200
+      ]
+    ],
+    "duration_ms": 12000,
+    "bytes": 2413208
+  },
+  {
+    "index": 8,
+    "house": 15,
+    "gif": "episode_008_house_15_success_opened_without_grasp_comparison.gif",
+    "source_mp4": "../success/opened_without_grasp/episode_008_house_15_success_opened_without_grasp_comparison.mp4",
+    "grasp_label": "opened_without_grasp",
+    "grasp_frames": 0,
+    "min_grasp_frames": 30,
+    "speed": 2,
+    "fps": 10,
+    "excerpt": false,
+    "source_ranges_seconds": "full",
+    "duration_ms": 14200,
+    "bytes": 6970682
+  },
+  {
+    "index": 33,
+    "house": 38,
+    "gif": "episode_033_house_38_success_opened_without_grasp_comparison.gif",
+    "source_mp4": "../success/opened_without_grasp/episode_033_house_38_success_opened_without_grasp_comparison.mp4",
+    "grasp_label": "opened_without_grasp",
+    "grasp_frames": 0,
+    "min_grasp_frames": 30,
+    "speed": 2,
+    "fps": 10,
+    "excerpt": false,
+    "source_ranges_seconds": "full",
+    "duration_ms": 22000,
+    "bytes": 15510755
+  }
+]

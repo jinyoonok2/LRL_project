@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-11-19T07:08:16.302223+00:00",
+  "authorization": "User requested removal of unnecessary LRL storage after quota exhaustion.",
+  "action": "Remove only seven verified untracked stale ELF core dumps; preserve source data, checkpoints, evaluation evidence, environments and slide history.",
+  "files": [
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.3971227",
+      "bytes": 12166090752,
+      "allocated_bytes": 6700466688,
+      "mtime_utc": "2026-11-19T04:09:40.890221+00:00",
+      "owner": 15731289,
+      "elf_core": true,
+      "tracked": false
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.3971440",
+      "bytes": 11803742208,
+      "allocated_bytes": 7269548544,
+      "mtime_utc": "2026-11-19T04:14:28.736418+00:00",
+      "owner": 15731289,
+      "elf_core": true,
+      "tracked": false
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.3972187",
+      "bytes": 11798810624,
+      "allocated_bytes": 6182806016,
+      "mtime_utc": "2026-11-19T04:18:47.706654+00:00",
+      "owner": 15731289,
+      "elf_core": true,
+      "tracked": false
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.3972623",
+      "bytes": 11805429760,
+      "allocated_bytes": 7270990336,
+      "mtime_utc": "2026-11-19T04:23:30.388641+00:00",
+      "owner": 15731289,
+      "elf_core": true,
+      "tracked": false
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.3973279",
+      "bytes": 12693417984,
+      "allocated_bytes": 6856466944,
+      "mtime_utc": "2026-11-19T04:28:07.674614+00:00",
+      "owner": 15731289,
+      "elf_core": true,
+      "tracked": false
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.3973706",
+      "bytes": 7420530688,
+      "allocated_bytes": 1432035840,
+      "mtime_utc": "2026-11-19T04:31:58.124906+00:00",
+      "owner": 15731289,
+      "elf_core": true,
+      "tracked": false
+    },
+    {
+      "path": "/u/xna8aw/workspace/live-robotics-lab/LRL_project/MolmoBot/MolmoBot/core.3983364",
+      "bytes": 7259045888,
+      "allocated_bytes": 1540366848,
+      "mtime_utc": "2026-11-19T06:03:02.958618+00:00",
+      "owner": 15731289,
+      "elf_core": true,
+      "tracked": false
+    }
+  ],
+  "allocated_bytes_removed": 37252681216,
+  "status": "removed",
+  "completed_utc": "2026-11-19T07:08:16.370187+00:00",
+  "prevention": {
+    "file": "lrl_molmospaces_extensions/__init__.py",
+    "change": "Set RLIMIT_CORE soft limit to zero on LRL extension import; preserve hard limit and text logging.",
+    "sha256": "027e447948dc3ba17849845d36f1630f305cba88bf8aeb45557990311be0b5e6",
+    "verified_core_soft_limit": 0
+  },
+  "archived_checkpoint_cleanup_record": "results/maintenance/archived_checkpoint_payload_cleanup_20261119.json",
+  "storage_scope": {
+    "home_crash_dumps_removed_gib": 34.694262981414795,
+    "external_archived_checkpoint_shards_removed_gib": 497.2498092651367,
+    "checkout_after_approx_gib": 2.4,
+    "environment_retained_approx_gib": 15,
+    "all_slide_history_preserved": true
+  }
+}

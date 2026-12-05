@@ -1,0 +1,141 @@
+{
+  "meeting_date": "2026-10-19",
+  "assets": [],
+  "slide_mapping": {
+    "2": [
+      "slide02_opening_and_grasp_results_table.png"
+    ],
+    "3": [
+      "slide03_push_and_pull_have_different_failure_patterns_table.png"
+    ],
+    "4": [
+      "slide04_expert_recordings_and_grasp_continuity_table.png"
+    ]
+  },
+  "generators": {
+    "tables": "docs/slide_history/scripts/export_slide_tables.py"
+  },
+  "table_images": [
+    {
+      "slides": [
+        2
+      ],
+      "file": "slide02_opening_and_grasp_results_table.png",
+      "title": "Slide 2 \u2014 Baseline Results on Both Sets",
+      "kind": "table_png",
+      "markdown_cells": [
+        [
+          "Measure",
+          "Authors\u2019 benchmark, 100",
+          "Our opening segments, 168"
+        ],
+        [
+          "Door opened",
+          "81/100, 81.0%",
+          "140/168, 83.3%"
+        ],
+        [
+          "Opened + 30 grasp frames by first success",
+          "36/100, 36.0%",
+          "97/168, 57.7%"
+        ],
+        [
+          "Opened + 30 grasp frames over full rollout",
+          "37/100, 37.0%",
+          "109/168, 64.9%"
+        ],
+        [
+          "Did not open",
+          "19/100, 19.0%",
+          "28/168, 16.7%"
+        ]
+      ],
+      "dimensions": [
+        2600,
+        772
+      ],
+      "bytes": 100309,
+      "sha256": "c3e0617c40f190ed6b2f3987eed13d8e422a5ee7da444a3305387bd63ef3ba4f"
+    },
+    {
+      "slides": [
+        3
+      ],
+      "file": "slide03_push_and_pull_have_different_failure_patterns_table.png",
+      "title": "Slide 3 \u2014 Push and Pull Have Different Failure Patterns",
+      "kind": "table_png",
+      "markdown_cells": [
+        [
+          "Measure",
+          "Push, 88 tests",
+          "Pull, 80 tests"
+        ],
+        [
+          "Door opened",
+          "84/88, 95.5%",
+          "56/80, 70.0%"
+        ],
+        [
+          "Grasp threshold by first success",
+          "46/88, 52.3%",
+          "51/80, 63.8%"
+        ],
+        [
+          "Grasp threshold over full rollout",
+          "58/88, 65.9%",
+          "51/80, 63.8%"
+        ],
+        [
+          "Did not open",
+          "4/88, 4.5%",
+          "24/80, 30.0%"
+        ]
+      ],
+      "dimensions": [
+        2600,
+        704
+      ],
+      "bytes": 81244,
+      "sha256": "52cfeca24a399aac9cb99b15727d2fd06d57b8a77cb3a9694e60c03a97a6721d"
+    },
+    {
+      "slides": [
+        4
+      ],
+      "file": "slide04_expert_recordings_and_grasp_continuity_table.png",
+      "title": "Slide 4 \u2014 Expert Recordings and Grasp Continuity",
+      "kind": "table_png",
+      "markdown_cells": [
+        [
+          "Expert recording measure",
+          "Our generated, 601",
+          "Official validation, 197"
+        ],
+        [
+          "30 contact frames by first opening success",
+          "92.8%",
+          "98.5%"
+        ],
+        [
+          "Median contact time through first success",
+          "6.3 s",
+          "8.7 s"
+        ],
+        [
+          "Median longest continuous contact",
+          "4.4 s",
+          "8.4 s"
+        ]
+      ],
+      "dimensions": [
+        2600,
+        644
+      ],
+      "bytes": 71499,
+      "sha256": "915bac4ffc21e48b6fb58030a5462ff4fe2b181fe26493b1cc61d0a3baa89bea"
+    }
+  ],
+  "supporting_files": [
+    "tables.json"
+  ]
+}
