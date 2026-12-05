@@ -1,5 +1,9 @@
 # Live Robotics Lab — MolmoBot Navigation and Door Opening
 
+> This repository is a sub-repository of
+> [Long-Horizon Policy Learning](https://github.com/jinyoonok2/long-horizon-policy-learning)
+> (formerly part-aware policy learning), included there as `LRL_project/`.
+
 **Project scope: Live Robotics Lab (LRL).** The previous/corrected 20k runs
 fine-tune MolmoBot's language/action components on generated navigation-to-door
 demonstrations. The added pose predictor trained by job `6838322` belongs to
